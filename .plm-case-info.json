@@ -1,1 +1,2096 @@
-{}
+{
+ "TsFile-828": {
+  "name": "NewWriter｜path=正常 ASCII 路径",
+  "nodeId": "TestNewWriter/path_正常_ASCII_路径",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-829": {
+  "name": "NewWriter｜path=含中文路径",
+  "nodeId": "TestNewWriterPathForms/path_含中文路径",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-830": {
+  "name": "NewWriter｜path=含空格路径",
+  "nodeId": "TestNewWriterPathForms/path_含空格路径",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-831": {
+  "name": "NewWriter｜path=超长路径（单段>255）",
+  "nodeId": "TestWriterPathBounds/超长路径_单段_255_字节以上",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-832": {
+  "name": "NewWriter｜path=空字符串",
+  "nodeId": "TestNewWriter/path_空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-833": {
+  "name": "NewWriter｜path=含内嵌 NUL",
+  "nodeId": "TestNewWriter/path_含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-834": {
+  "name": "NewWriter｜path=不存在的目录",
+  "nodeId": "TestNewWriter/path_不存在的目录",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-835": {
+  "name": "NewWriter｜path=目录路径",
+  "nodeId": "TestNewWriterPathForms/path_目录路径",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-836": {
+  "name": "NewWriter｜path=只读目录",
+  "nodeId": "TestWriterPathBounds/不可写目录",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-837": {
+  "name": "NewWriter｜schema.Table=合法名",
+  "nodeId": "TestNewWriter/schema_Table_合法名_大小写归一",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-838": {
+  "name": "NewWriter｜schema.Table=大小写混合",
+  "nodeId": "TestNewWriterSchemaForms/schema_Table_大小写混合",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-839": {
+  "name": "NewWriter｜schema.Table=空字符串",
+  "nodeId": "TestNewWriter/schema_Table_空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-840": {
+  "name": "NewWriter｜schema.Table=含内嵌 NUL",
+  "nodeId": "TestNewWriter/schema_Table_含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-841": {
+  "name": "NewWriter｜schema.Columns=单列 FIELD",
+  "nodeId": "TestNewWriterSchemaForms/schema_Columns_单列_FIELD",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-842": {
+  "name": "NewWriter｜schema.Columns=1 TAG + 十类 FIELD",
+  "nodeId": "TestNewWriter/schema_Columns_1_TAG_十类_FIELD",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-843": {
+  "name": "NewWriter｜schema.Columns=空数组",
+  "nodeId": "TestNewWriter/schema_Columns_空数组",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-844": {
+  "name": "NewWriter｜schema.Columns 某列名为空串",
+  "nodeId": "TestNewWriter/某列名为空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-845": {
+  "name": "NewWriter｜schema.Columns 列名含 NUL",
+  "nodeId": "TestNewWriter/列名含_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-846": {
+  "name": "NewWriter｜schema.Columns 重复列名（同大小写）",
+  "nodeId": "TestNewWriter/重复列名_同大小写",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-847": {
+  "name": "NewWriter｜schema.Columns 重复列名（大小写不同）",
+  "nodeId": "TestNewWriter/重复列名_大小写不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-848": {
+  "name": "NewWriter｜schema.Columns DataType=VECTOR(6)",
+  "nodeId": "TestNewWriter/DataType_VECTOR_6",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-849": {
+  "name": "NewWriter｜schema.Columns DataType=NULL_TYPE(7)",
+  "nodeId": "TestNewWriter/DataType_NULL_TYPE_7",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-850": {
+  "name": "NewWriter｜schema.Columns DataType=越界(99)",
+  "nodeId": "TestNewWriterSchemaForms/DataType_越界_99",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-851": {
+  "name": "NewWriter｜schema.Columns DataType=负数(-1)",
+  "nodeId": "TestNewWriterSchemaForms/DataType_负数_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-852": {
+  "name": "NewWriter｜schema.Columns Category=非法(2)",
+  "nodeId": "TestNewWriterSchemaForms/Category_非法_2",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-853": {
+  "name": "NewWriter｜schema.Columns Category=-1",
+  "nodeId": "TestNewWriterSchemaForms/Category_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-854": {
+  "name": "NewWriter｜schema.Columns TAG 列用 INT32",
+  "nodeId": "TestNewWriter/TAG_列用_INT32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-855": {
+  "name": "NewWriter｜options=不传（默认阈值 128 MiB）",
+  "nodeId": "TestNewWriter/options_不传_默认阈值",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-856": {
+  "name": "NewWriter｜WithMemoryThreshold(1)",
+  "nodeId": "TestNewWriterOptionsAndPaths/WithMemoryThreshold_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-857": {
+  "name": "NewWriter｜WithMemoryThreshold(128<<20)",
+  "nodeId": "TestNewWriterOptionsAndPaths/WithMemoryThreshold_128MiB",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-858": {
+  "name": "NewWriter｜WithMemoryThreshold(MaxUint64)",
+  "nodeId": "TestWriterMemoryThresholdBounds/WithMemoryThreshold_MaxUint64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-859": {
+  "name": "NewWriter｜WithMemoryThreshold(0)",
+  "nodeId": "TestNewWriter/WithMemoryThreshold_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-860": {
+  "name": "NewWriter｜options 含 nil option",
+  "nodeId": "TestNewWriter/options_含_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-861": {
+  "name": "NewWriter｜options 多个阈值选项叠加",
+  "nodeId": "TestWriterMemoryThresholdBounds/多个阈值选项叠加",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-862": {
+  "name": "NewWriter｜构造后修改原 TableSchema",
+  "nodeId": "TestNewWriter/构造后修改原_TableSchema_副本语义",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-863": {
+  "name": "NewWriter｜同名文件已存在",
+  "nodeId": "TestNewWriterOptionsAndPaths/同名文件已存在_截断覆盖",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-864": {
+  "name": "NewWriter｜非法 schema 构造失败后再构造合法 Writer",
+  "nodeId": "TestNewWriterOptionsAndPaths/非法_schema_失败后再构造合法_Writer",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-865": {
+  "name": "NewTablet｜columns=单列合法",
+  "nodeId": "TestNewTabletColumnsForms/columns_单列合法",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-866": {
+  "name": "NewTablet｜columns=多列合法",
+  "nodeId": "TestNewTabletColumnsForms/columns_多列合法_列名小写归一",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-867": {
+  "name": "NewTablet｜columns=空数组",
+  "nodeId": "TestNewTablet/columns_空数组",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-868": {
+  "name": "NewTablet｜columns 某列名为空串",
+  "nodeId": "TestNewTablet/某列名为空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-869": {
+  "name": "NewTablet｜columns 列名含 NUL",
+  "nodeId": "TestNewTablet/列名含_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-870": {
+  "name": "NewTablet｜columns 重复列名（同大小写）",
+  "nodeId": "TestNewTabletColumnsForms/重复列名_同大小写",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-871": {
+  "name": "NewTablet｜columns 重复列名（大小写不同）",
+  "nodeId": "TestNewTabletColumnsForms/重复列名_大小写不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-872": {
+  "name": "NewTablet｜columns DataType=VECTOR/NULL_TYPE",
+  "nodeId": "TestNewTabletColumnsForms/columns_DataType_VECTOR_NULL_TYPE_合并断言三种非法类型",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-873": {
+  "name": "NewTablet｜columns DataType=越界(99)",
+  "nodeId": "TestNewTabletColumnsForms/columns_DataType_VECTOR_NULL_TYPE_合并断言三种非法类型",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-874": {
+  "name": "NewTablet｜maxRows=-1",
+  "nodeId": "TestNewTablet/maxRows_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-875": {
+  "name": "NewTablet｜maxRows=0",
+  "nodeId": "TestNewTablet/maxRows_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-876": {
+  "name": "NewTablet｜maxRows=1",
+  "nodeId": "TestNewTablet/maxRows_1_可写_1_行",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-877": {
+  "name": "NewTablet｜maxRows=2",
+  "nodeId": "TestNewTabletBounds/maxRows_2",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-878": {
+  "name": "NewTablet｜maxRows=2^30-1",
+  "nodeId": "TestNewTabletColumnsForms/maxRows_2_30_minus_1_超界非法使用_仅记录",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-879": {
+  "name": "NewTablet｜maxRows=2^30",
+  "nodeId": "TestNewTablet/maxRows_2_30_ErrOverflow",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-880": {
+  "name": "NewTablet｜maxRows=2^30+1",
+  "nodeId": "TestNewTabletColumnsForms/maxRows_2_30_plus_1_ErrOverflow",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-881": {
+  "name": "NewTablet｜Rows() 初始值",
+  "nodeId": "TestNewTabletColumnsForms/Rows_初始值",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-882": {
+  "name": "NewTablet｜Rows() 逐行写入后",
+  "nodeId": "TestNewTabletColumnsForms/Rows_逐行写入后",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-883": {
+  "name": "NewTablet｜Rows() 关闭后",
+  "nodeId": "TestNewTabletBounds/Rows_关闭后",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-884": {
+  "name": "Tablet.AddTimestamp｜row=0",
+  "nodeId": "TestTabletAddTimestamp/row_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-885": {
+  "name": "Tablet.AddTimestamp｜row=maxRows-1",
+  "nodeId": "TestTabletAddTimestampBounds/row_maxRows-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-886": {
+  "name": "Tablet.AddTimestamp｜row=-1",
+  "nodeId": "TestTabletAddTimestamp/row_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-887": {
+  "name": "Tablet.AddTimestamp｜row=maxRows",
+  "nodeId": "TestTabletAddTimestamp/row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-888": {
+  "name": "Tablet.AddTimestamp｜ts=MinInt64",
+  "nodeId": "TestTabletAddTimestampBounds/ts_MinInt64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-889": {
+  "name": "Tablet.AddTimestamp｜ts=0",
+  "nodeId": "TestTabletAddTimestampBounds/ts_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-890": {
+  "name": "Tablet.AddTimestamp｜ts=MaxInt64",
+  "nodeId": "TestTabletAddTimestampBounds/ts_MaxInt64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-891": {
+  "name": "Tablet.AddTimestamp｜关闭后再调用",
+  "nodeId": "TestTabletAddTimestampBounds/关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-892": {
+  "name": "Tablet.SetBool｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetBool_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-893": {
+  "name": "Tablet.SetBool｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetBool_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-894": {
+  "name": "Tablet.SetBool｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetBool_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-895": {
+  "name": "Tablet.SetBool｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetBool_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-896": {
+  "name": "Tablet.SetBool｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetBool_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-897": {
+  "name": "Tablet.SetBool｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetBool_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-898": {
+  "name": "Tablet.SetInt32｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt32_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-899": {
+  "name": "Tablet.SetInt32｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt32_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-900": {
+  "name": "Tablet.SetInt32｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt32_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-901": {
+  "name": "Tablet.SetInt32｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt32_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-902": {
+  "name": "Tablet.SetInt32｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt32_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-903": {
+  "name": "Tablet.SetInt32｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetInt32_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-904": {
+  "name": "Tablet.SetInt64｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt64_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-905": {
+  "name": "Tablet.SetInt64｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt64_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-906": {
+  "name": "Tablet.SetInt64｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt64_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-907": {
+  "name": "Tablet.SetInt64｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt64_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-908": {
+  "name": "Tablet.SetInt64｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetInt64_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-909": {
+  "name": "Tablet.SetInt64｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetInt64_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-910": {
+  "name": "Tablet.SetFloat32｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat32_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-911": {
+  "name": "Tablet.SetFloat32｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat32_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-912": {
+  "name": "Tablet.SetFloat32｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat32_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-913": {
+  "name": "Tablet.SetFloat32｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat32_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-914": {
+  "name": "Tablet.SetFloat32｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat32_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-915": {
+  "name": "Tablet.SetFloat32｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetFloat32_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-916": {
+  "name": "Tablet.SetFloat64｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat64_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-917": {
+  "name": "Tablet.SetFloat64｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat64_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-918": {
+  "name": "Tablet.SetFloat64｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat64_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-919": {
+  "name": "Tablet.SetFloat64｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat64_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-920": {
+  "name": "Tablet.SetFloat64｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetFloat64_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-921": {
+  "name": "Tablet.SetFloat64｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetFloat64_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-922": {
+  "name": "Tablet.SetString｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetString_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-923": {
+  "name": "Tablet.SetString｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetString_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-924": {
+  "name": "Tablet.SetString｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetString_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-925": {
+  "name": "Tablet.SetString｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetString_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-926": {
+  "name": "Tablet.SetString｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetString_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-927": {
+  "name": "Tablet.SetString｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetString_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-928": {
+  "name": "Tablet.SetBytes｜row=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetBytes_row_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-929": {
+  "name": "Tablet.SetBytes｜row=maxRows",
+  "nodeId": "TestTabletSettersIndexAndType/SetBytes_row_maxRows",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-930": {
+  "name": "Tablet.SetBytes｜column=-1",
+  "nodeId": "TestTabletSettersIndexAndType/SetBytes_column_neg1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-931": {
+  "name": "Tablet.SetBytes｜column=列数",
+  "nodeId": "TestTabletSettersIndexAndType/SetBytes_column_count",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-932": {
+  "name": "Tablet.SetBytes｜目标列为其它类型",
+  "nodeId": "TestTabletSettersIndexAndType/SetBytes_column_type_mismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-933": {
+  "name": "Tablet.SetBytes｜关闭后再调用",
+  "nodeId": "TestTabletSettersClosed/SetBytes_关闭后再调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-934": {
+  "name": "Tablet 值边界｜SetBool(true/false)",
+  "nodeId": "TestTabletValueBoundsSingle/SetBool_true_false",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-935": {
+  "name": "Tablet 值边界｜SetInt32(MinInt32)",
+  "nodeId": "TestTabletValueBoundsSingle/SetInt32_MinInt32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-936": {
+  "name": "Tablet 值边界｜SetInt32(MaxInt32)",
+  "nodeId": "TestTabletValueBoundsSingle/SetInt32_MaxInt32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-937": {
+  "name": "Tablet 值边界｜SetInt64(MinInt64)",
+  "nodeId": "TestTabletValueBoundsSingle/SetInt64_MinInt64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-938": {
+  "name": "Tablet 值边界｜SetInt64(MaxInt64)",
+  "nodeId": "TestTabletValueBoundsSingle/SetInt64_MaxInt64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-939": {
+  "name": "Tablet 值边界｜SetFloat32(±Inf)",
+  "nodeId": "TestTabletValueBoundsExtra/SetFloat32_正负_Inf",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-940": {
+  "name": "Tablet 值边界｜SetFloat64(NaN)",
+  "nodeId": "TestTabletValueBoundsExtra/SetFloat64_NaN",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-941": {
+  "name": "Tablet 值边界｜SetString(空串)",
+  "nodeId": "TestTabletValueBoundsSingle/SetString_空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-942": {
+  "name": "Tablet 值边界｜SetString(含内嵌 NUL)",
+  "nodeId": "TestTabletValueBounds/SetString_值含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-943": {
+  "name": "Tablet 值边界｜SetString(超长 1 MiB)",
+  "nodeId": "TestTabletValueBoundsExtra/SetString_超长_1_MiB",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-944": {
+  "name": "Tablet 值边界｜SetBytes(空字节串)",
+  "nodeId": "TestTabletValueBoundsSingle/SetBytes_空字节串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-945": {
+  "name": "Tablet 值边界｜SetBytes(内嵌 NUL)",
+  "nodeId": "TestTabletValueBoundsSingle/SetBytes_内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-946": {
+  "name": "Tablet 值边界｜SetBytes(超 MaxInt32 长度)",
+  "nodeId": "TestTabletValueBoundsExtra/SetBytes_超_MaxInt32_长度",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-947": {
+  "name": "Tablet.Close｜重复关闭",
+  "nodeId": "TestTabletCloseExtra/重复关闭",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-948": {
+  "name": "Tablet.Close｜关闭后 AddTimestamp",
+  "nodeId": "TestTabletClosedAndReuse/关闭后_AddTimestamp",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-949": {
+  "name": "Writer.WriteTableTablet｜3 行含 null 往返",
+  "nodeId": "TestWriteTableTablet/3_行含_null_往返",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-950": {
+  "name": "Writer.WriteTableTablet｜Tablet 列数少于表结构",
+  "nodeId": "TestWriteTableTabletMismatch/Tablet_列数少于表结构",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-951": {
+  "name": "Writer.WriteTableTablet｜Tablet 列名与表结构不同",
+  "nodeId": "TestWriteTableTabletMismatch/Tablet_列名与表结构不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-952": {
+  "name": "Writer.WriteTableTablet｜Tablet 列序与表结构不同",
+  "nodeId": "TestWriteTableTabletMismatch/Tablet_列序与表结构不同_待实测钉死",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-953": {
+  "name": "Writer.WriteTableTablet｜Tablet 列类型与表结构不同",
+  "nodeId": "TestWriteTableTabletMismatch/Tablet_列类型与表结构不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-954": {
+  "name": "Writer.WriteTableTablet｜tablet=nil",
+  "nodeId": "TestWriteTableTabletMismatch/tablet_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-955": {
+  "name": "Writer.WriteTableTablet｜Writer 关闭后调用",
+  "nodeId": "TestWriteTableTabletMismatch/Writer_关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-956": {
+  "name": "Writer.WriteTableTablet｜同一 Tablet 复用到两个 Writer",
+  "nodeId": "TestTabletClosedAndReuse/同一_Tablet_复用到两个_Writer",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-957": {
+  "name": "Writer.WriteArrowBatch｜data=nil Record",
+  "nodeId": "TestWriteArrowBatchInputs/data_nil_Record",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-958": {
+  "name": "Writer.WriteArrowBatch｜data=nil Table",
+  "nodeId": "TestWriteArrowBatchInputs/data_nil_Table",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-959": {
+  "name": "Writer.WriteArrowBatch｜data=非 Arrow 类型（int）",
+  "nodeId": "TestWriteArrowBatchInputs/data_非_Arrow_类型_int",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-960": {
+  "name": "Writer.WriteArrowBatch｜Writer 关闭后调用",
+  "nodeId": "TestWriteArrowBatchInputs/Writer_关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-961": {
+  "name": "Writer.WriteArrowBatch｜schema 列数=表列数（少 time 列）",
+  "nodeId": "TestWriteArrowBatch/Arrow_列数_表列数_缺_time_列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-962": {
+  "name": "Writer.WriteArrowBatch｜schema 列数>表列数+1",
+  "nodeId": "TestWriteArrowBatch/Arrow_列数_表列数_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-963": {
+  "name": "Writer.WriteArrowBatch｜time 列类型为 string",
+  "nodeId": "TestWriteArrowBatch/time_列类型为_string",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-964": {
+  "name": "Writer.WriteArrowBatch｜time 列含 null",
+  "nodeId": "TestWriteArrowBatch/time_列含_null",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-965": {
+  "name": "Writer.WriteArrowBatch｜schema 含重复列名",
+  "nodeId": "TestWriteArrowBatchSchemaChecks/schema_含重复列名",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-966": {
+  "name": "Writer.WriteArrowBatch｜schema 含表结构外的列",
+  "nodeId": "TestWriteArrowBatchSchemaChecks/schema_含表结构外的列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-967": {
+  "name": "Writer.WriteArrowBatch｜列类型与表结构不符",
+  "nodeId": "TestWriteArrowBatchSchemaChecks/列类型与表结构不符",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-968": {
+  "name": "Writer.WriteArrowBatch｜Record 基本往返（含 1 个 null）",
+  "nodeId": "TestWriteArrowBatch/Record_基本往返_含_1_个_null",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-969": {
+  "name": "Writer.WriteArrowBatch｜arrow.Table 写入等价性",
+  "nodeId": "TestWriteArrowTableAndOwnership/arrow_Table_写入等价性",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-970": {
+  "name": "Writer.WriteArrowBatch｜arrow.Table 多记录行数一致",
+  "nodeId": "TestWriteArrowBatchExtra/多记录_行数一致",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-971": {
+  "name": "Writer.WriteArrowBatch｜输入对象所有权",
+  "nodeId": "TestWriteArrowTableAndOwnership/输入对象所有权_写入后调用方_Release",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-972": {
+  "name": "Writer.WriteArrowBatch｜输出 Arrow 对象 Release",
+  "nodeId": "TestWriteArrowBatchExtra/输入对象_Release_后数据已落盘",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-973": {
+  "name": "Writer.AddProperty｜key=正常值",
+  "nodeId": "TestWriteAddProperty/key_正常值",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-974": {
+  "name": "Writer.AddProperty｜key=空字符串",
+  "nodeId": "TestWriteAddProperty/key_空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-975": {
+  "name": "Writer.AddProperty｜key=含内嵌 NUL",
+  "nodeId": "TestWriteAddProperty/key_含内嵌_NUL_需求只约束非空_NUL_未约束_记录实测行为",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-976": {
+  "name": "Writer.AddProperty｜key=超长 1 MiB",
+  "nodeId": "TestWriterAddPropertyBounds/key_超长_1_MiB",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-977": {
+  "name": "Writer.AddProperty｜value=正常值",
+  "nodeId": "TestWriteAddProperty/value_正常值_SDK_无属性读取接口_以文件可正常打开验证",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-978": {
+  "name": "Writer.AddProperty｜value=空字节串",
+  "nodeId": "TestWriteAddProperty/value_空字节串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-979": {
+  "name": "Writer.AddProperty｜value=含内嵌 NUL",
+  "nodeId": "TestWriteAddPropertyExtra/value_含内嵌_NUL_按字节写入",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-980": {
+  "name": "Writer.AddProperty｜value=超长 1 MiB",
+  "nodeId": "TestWriterAddPropertyBounds/value_超长_1_MiB",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-981": {
+  "name": "Writer.AddProperty｜关闭后调用",
+  "nodeId": "TestWriterAddPropertyBounds/关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-982": {
+  "name": "Writer.Flush｜写入后 Flush",
+  "nodeId": "TestWriterFlush/写入后_Flush",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-983": {
+  "name": "Writer.Flush｜重复 Flush",
+  "nodeId": "TestWriterFlush/重复_Flush",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-984": {
+  "name": "Writer.Flush｜未写入即 Flush",
+  "nodeId": "TestWriterFlushCloseBounds/未写入即_Flush",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-985": {
+  "name": "Writer.Flush｜关闭后 Flush",
+  "nodeId": "TestWriterFlushCloseBounds/关闭后_Flush",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-986": {
+  "name": "Writer.Close｜正常 Close",
+  "nodeId": "TestWriterClose/正常_Close_数据完整可读",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-987": {
+  "name": "Writer.Close｜重复 Close",
+  "nodeId": "TestWriterCloseState/重复_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-988": {
+  "name": "Writer.Close｜关闭后 WriteTableTablet",
+  "nodeId": "TestWriterCloseState/关闭后_WriteTableTablet",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-989": {
+  "name": "Writer.Close｜关闭后 AddProperty",
+  "nodeId": "TestWriterCloseState/关闭后_AddProperty",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-990": {
+  "name": "Writer.Close｜关闭后 Flush",
+  "nodeId": "TestWriterCloseBounds/关闭后_Flush",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 写入与数据组织（含源码校验口径：名称非空无 NUL、maxRows<2^30、TAG 必须 STRING、阈值须正数等）"
+ },
+ "TsFile-991": {
+  "name": "NewReader｜path=正常文件",
+  "nodeId": "TestNewReader/path_正常文件",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-992": {
+  "name": "NewReader｜path=不存在文件",
+  "nodeId": "TestNewReader/path_不存在文件",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-993": {
+  "name": "NewReader｜path=目录",
+  "nodeId": "TestNewReaderDir/path_目录",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-994": {
+  "name": "NewReader｜path=空字符串",
+  "nodeId": "TestNewReader/path_空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-995": {
+  "name": "NewReader｜path=含内嵌 NUL",
+  "nodeId": "TestNewReader/path_含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-996": {
+  "name": "Reader.Query.table｜合法表名",
+  "nodeId": "TestQueryTable/合法表名",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-997": {
+  "name": "Reader.Query.table｜表名大小写不同",
+  "nodeId": "TestQueryTableCaseInsensitive/表名大小写不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-998": {
+  "name": "Reader.Query.table｜不存在的表",
+  "nodeId": "TestQueryTable/不存在的表",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-999": {
+  "name": "Reader.Query.table｜空字符串",
+  "nodeId": "TestQueryTable/空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1000": {
+  "name": "Reader.Query.table｜含内嵌 NUL",
+  "nodeId": "TestQueryTable/含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1001": {
+  "name": "Reader.Query.columns｜单列合法",
+  "nodeId": "TestQueryColumns/单列合法",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1002": {
+  "name": "Reader.Query.columns｜多列合法（顺序保持）",
+  "nodeId": "TestQueryColumnsExtra/多列合法_顺序保持",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1003": {
+  "name": "Reader.Query.columns｜不存在的列",
+  "nodeId": "TestQueryColumns/不存在的列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1004": {
+  "name": "Reader.Query.columns｜空数组",
+  "nodeId": "TestQueryColumns/空数组",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1005": {
+  "name": "Reader.Query.columns｜数组含空字符串",
+  "nodeId": "TestQueryColumns/数组含空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1006": {
+  "name": "Reader.Query.columns｜数组含内嵌 NUL",
+  "nodeId": "TestQueryColumns/数组含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1007": {
+  "name": "Reader.Query.columns｜数组含重复列",
+  "nodeId": "TestQueryColumnsExtra/数组含重复列_待实测钉死",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1008": {
+  "name": "Reader.Query.columns｜列数超 int32 上限",
+  "nodeId": "TestQueryColumnsCountBound/列数超_int32_上限",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1009": {
+  "name": "Reader.Query.options｜不传 option",
+  "nodeId": "TestQueryOptions/不传_option_全时段_无限行_行模式",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1010": {
+  "name": "Reader.Query.options｜options 含 nil",
+  "nodeId": "TestQueryOptions/options_含_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1011": {
+  "name": "Reader.Query.options｜同一选项集不同顺序传入",
+  "nodeId": "TestQueryOptionsOrderIndependent/同一选项集不同顺序传入",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1012": {
+  "name": "Query.WithTimeRange｜不传时间范围（默认全时段）",
+  "nodeId": "TestWithTimeRange/不传时间范围_默认全时段",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1013": {
+  "name": "Query.WithTimeRange｜start<end 命中若干行",
+  "nodeId": "TestWithTimeRange/start_end_闭区间",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1014": {
+  "name": "Query.WithTimeRange｜start=end",
+  "nodeId": "TestWithTimeRangeExtra/start_end",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1015": {
+  "name": "Query.WithTimeRange｜start>end",
+  "nodeId": "TestWithTimeRange/start_end_倒置区间_空结果",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1016": {
+  "name": "Query.WithTimeRange｜start=MinInt64,end=MaxInt64",
+  "nodeId": "TestWithTimeRangeExtra/start_MinInt64_end_MaxInt64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1017": {
+  "name": "Query.WithTimeRange｜范围外（无命中）",
+  "nodeId": "TestWithTimeRangeExtra/范围外_无命中",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1018": {
+  "name": "Query.WithTimeRange｜与 WithOffset 组合",
+  "nodeId": "TestWithTimeRangeExtra/与_WithOffset_组合",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1019": {
+  "name": "Query.WithTimeRange｜与 WithTagFilter 组合",
+  "nodeId": "TestWithTimeRange/时间范围_TagFilter_交集",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1020": {
+  "name": "Query.WithOffset｜offset=0",
+  "nodeId": "TestWithOffsetExtra/offset_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1021": {
+  "name": "Query.WithOffset｜offset=1",
+  "nodeId": "TestWithOffset/offset_1_跳过首行",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1022": {
+  "name": "Query.WithOffset｜offset>行数",
+  "nodeId": "TestWithOffsetExtra/offset_行数",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1023": {
+  "name": "Query.WithOffset｜offset=-1",
+  "nodeId": "TestWithOffset/offset_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1024": {
+  "name": "Query.WithOffset｜offset=MaxInt32",
+  "nodeId": "TestQueryOffsetLimitBounds/offset_MaxInt32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1025": {
+  "name": "Query.WithOffset｜offset=MaxInt32+1",
+  "nodeId": "TestWithOffsetExtra/offset_MaxInt32_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1026": {
+  "name": "Query.WithLimit｜limit=1",
+  "nodeId": "TestWithLimit/limit_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1027": {
+  "name": "Query.WithLimit｜limit=0",
+  "nodeId": "TestWithLimit/limit_0_空结果且无错误",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1028": {
+  "name": "Query.WithLimit｜limit=-1",
+  "nodeId": "TestWithLimit/limit_-1_不限",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1029": {
+  "name": "Query.WithLimit｜limit=-2",
+  "nodeId": "TestWithLimitExtra/limit_-2_按不限处理",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1030": {
+  "name": "Query.WithLimit｜limit>行数",
+  "nodeId": "TestWithLimitExtra/limit_行数",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1031": {
+  "name": "Query.WithLimit｜limit=MaxInt32",
+  "nodeId": "TestQueryOffsetLimitBounds/limit_MaxInt32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1032": {
+  "name": "Query.WithLimit｜limit=MaxInt32+1",
+  "nodeId": "TestWithLimitExtra/limit_MaxInt32_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1033": {
+  "name": "Query.Offset+Limit｜Offset 与 Limit 同时使用",
+  "nodeId": "TestOffsetAndLimit/Offset_与_Limit_同时使用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1034": {
+  "name": "Query.Offset+Limit｜Offset+Limit 大于结果集",
+  "nodeId": "TestOffsetLimitExtra/Offset_Limit_大于结果集",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1035": {
+  "name": "Query.WithBatchSize｜batchSize=0（行模式）",
+  "nodeId": "TestWithBatchSize/batchSize_0_行模式可用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1036": {
+  "name": "Query.WithBatchSize｜batchSize=-1（按行模式）",
+  "nodeId": "TestWithBatchSizeExtra/batchSize_-1_按行模式",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1037": {
+  "name": "Query.WithBatchSize｜batchSize=1",
+  "nodeId": "TestWithBatchSizeExtra/batchSize_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1038": {
+  "name": "Query.WithBatchSize｜batchSize>行数（不足一批）",
+  "nodeId": "TestWithBatchSizeExtra/batchSize_行数_不足一批",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1039": {
+  "name": "Query.WithBatchSize｜batchSize=MaxInt32",
+  "nodeId": "TestWithBatchSizeExtra/batchSize_MaxInt32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1040": {
+  "name": "Query.WithBatchSize｜batchSize=MaxInt32+1",
+  "nodeId": "TestWithBatchSizeExtra/batchSize_MaxInt32_1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1041": {
+  "name": "Query.WithBatchSize｜批次循环到 io.EOF",
+  "nodeId": "TestWithBatchSize/批次循环到_io_EOF",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1042": {
+  "name": "Query.WithBatchSize｜尾批次行数",
+  "nodeId": "TestWithBatchSizeExtra/尾批次行数",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1043": {
+  "name": "TagFilter 构造｜filter=nil",
+  "nodeId": "TestTagFilterConstruct/filter_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1045": {
+  "name": "TagFilter 构造｜列名为空串",
+  "nodeId": "TestTagFilterConstruct/列名为空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1046": {
+  "name": "TagFilter 构造｜列名含内嵌 NUL",
+  "nodeId": "TestTagFilterConstruct/列名含_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1047": {
+  "name": "TagFilter 构造｜值含内嵌 NUL",
+  "nodeId": "TestTagFilterConstruct/值含_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1048": {
+  "name": "TagFilter 构造｜Between(lower>upper)",
+  "nodeId": "TestTagFilterConstruct/Between_lower_upper",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1049": {
+  "name": "TagFilter 构造｜Between 的 upper 含 NUL",
+  "nodeId": "TestTagFilterConstructExtra/Between_的_upper_含_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1050": {
+  "name": "TagFilter 构造｜Not(nil)",
+  "nodeId": "TestTagFilterConstructExtra/Not_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1051": {
+  "name": "TagFilter 构造｜And(合法,nil)",
+  "nodeId": "TestTagFilterConstructExtra/And_合法_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1052": {
+  "name": "TagFilter 算子｜Eq 命中",
+  "nodeId": "TestTagFilterOperators/Eq_命中",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1053": {
+  "name": "TagFilter 算子｜Neq",
+  "nodeId": "TestTagFilterOperators/Neq",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1054": {
+  "name": "TagFilter 算子｜Lt",
+  "nodeId": "TestTagFilterOperatorsExtra/Lt",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1055": {
+  "name": "TagFilter 算子｜Lte",
+  "nodeId": "TestTagFilterOperatorsExtra/Lte",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1056": {
+  "name": "TagFilter 算子｜Gt",
+  "nodeId": "TestTagFilterOperatorsExtra/Gt",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1057": {
+  "name": "TagFilter 算子｜Gte",
+  "nodeId": "TestTagFilterOperatorsExtra/Gte",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1058": {
+  "name": "TagFilter 算子｜Between",
+  "nodeId": "TestTagFilterOperatorsExtra/Between",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1059": {
+  "name": "TagFilter 算子｜不存在的值",
+  "nodeId": "TestTagFilterOperatorsExtra/不存在的值",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1060": {
+  "name": "TagFilter 非法条件｜对 FIELD 列构造 Eq",
+  "nodeId": "TestTagFilterInvalid/对_FIELD_列构造_Eq",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1061": {
+  "name": "TagFilter 非法条件｜对不存在的列构造条件",
+  "nodeId": "TestTagFilterInvalid/不存在的列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1062": {
+  "name": "TagFilter 非法条件｜值类型与列不匹配",
+  "nodeId": "TestTagFilterInvalidExtra/值类型与列不匹配",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1063": {
+  "name": "TagFilter 组合｜And(两个命中条件)",
+  "nodeId": "TestTagFilterCombine/And",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1064": {
+  "name": "TagFilter 组合｜Or(两个命中条件)",
+  "nodeId": "TestTagFilterCombine/Or",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1065": {
+  "name": "TagFilter 组合｜Not(条件)",
+  "nodeId": "TestTagFilterCombine/Not",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1066": {
+  "name": "TagFilter 组合｜And+Or+Not 深度 3 嵌套",
+  "nodeId": "TestTagFilterNestedExtra/And_Or_Not_深度_3_嵌套",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1067": {
+  "name": "Reader.GetTableSchema｜合法表名",
+  "nodeId": "TestGetTableSchema/合法表名",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1068": {
+  "name": "Reader.GetTableSchema｜表名大小写不同",
+  "nodeId": "TestGetTableSchemaExtra/表名大小写不同",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1069": {
+  "name": "Reader.GetTableSchema｜不存在的表",
+  "nodeId": "TestGetTableSchema/不存在的表",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1070": {
+  "name": "Reader.GetTableSchema｜空字符串",
+  "nodeId": "TestGetTableSchemaExtra/空字符串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1071": {
+  "name": "Reader.GetTableSchema｜含内嵌 NUL",
+  "nodeId": "TestGetTableSchemaExtra/含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1072": {
+  "name": "Reader.GetAllTableSchemas｜单表文件",
+  "nodeId": "TestGetAllTableSchemasExtra/单表文件",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1074": {
+  "name": "Reader.GetAllTableSchemas｜空文件",
+  "nodeId": "TestGetAllTableSchemasExtra/只建表未写数据_Go_写接口最小文件",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1075": {
+  "name": "Reader.GetAllTableSchemas｜Reader.Close 后访问已返回 Schema",
+  "nodeId": "TestGetAllTableSchemasExtra/Reader_Close_后已返回_Schema_仍可用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 查询与结果消费（Offset≥0、Limit<0 视为不限、BatchSize≤0 为行模式、TagFilter 合法性与范围约束）"
+ },
+ "TsFile-1076": {
+  "name": "ResultSet.Next｜逐行读取",
+  "nodeId": "TestResultSetNext/逐行读取顺序与行数",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1077": {
+  "name": "ResultSet.Next｜读到末尾",
+  "nodeId": "TestResultSetNext/读到末尾返回_false_nil",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1078": {
+  "name": "ResultSet.Next｜关闭后调用",
+  "nodeId": "TestResultSetNextExtra/关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1079": {
+  "name": "ResultSet.Next｜批次模式结果集上调用",
+  "nodeId": "TestResultSetNext/批次模式结果集调用_Next",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1080": {
+  "name": "ResultSet.Metadata｜列顺序",
+  "nodeId": "TestResultSetMetadataExtra/列顺序与查询列一致",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1081": {
+  "name": "ResultSet.Metadata｜时间戳列",
+  "nodeId": "TestResultSetMetadataExtra/时间戳列_第_1_列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1082": {
+  "name": "ResultSet.Metadata｜副本隔离",
+  "nodeId": "TestResultSetMetadataBoundsExtra/副本隔离",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1083": {
+  "name": "ResultSet.Metadata｜关闭后调用",
+  "nodeId": "TestResultSetMetadataBoundsExtra/关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1084": {
+  "name": "ResultSet.IsNull｜列 1（时间戳）",
+  "nodeId": "TestResultSetIsNullExtra/列_1_时间戳",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1085": {
+  "name": "ResultSet.IsNull｜列 n（末列）",
+  "nodeId": "TestResultSetIsNullExtra/列_n_末列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1086": {
+  "name": "ResultSet.IsNull｜列 0",
+  "nodeId": "TestResultSetIsNull/列_0",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1087": {
+  "name": "ResultSet.IsNull｜列 -1",
+  "nodeId": "TestResultSetIsNullExtra/列_-1",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1088": {
+  "name": "ResultSet.IsNull｜列 n+1",
+  "nodeId": "TestResultSetIsNull/列_n_1_结果列为_time_value_n_2",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1089": {
+  "name": "ResultSet.IsNull｜未 Next 即调用",
+  "nodeId": "TestResultSetIsNull/未_Next_即调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1090": {
+  "name": "ResultSet.IsNull｜批次模式结果集上调用",
+  "nodeId": "TestResultSetIsNullExtra/批次模式结果集上调用_IsNull",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1091": {
+  "name": "ResultSet.IsNull｜关闭后调用",
+  "nodeId": "TestResultSetIsNullExtra/关闭后调用",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1092": {
+  "name": "ResultSet getter｜Bool 列类型匹配",
+  "nodeId": "TestResultSetGetterTypes/Bool",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1093": {
+  "name": "ResultSet getter｜Int32 列类型匹配（含 DATE）",
+  "nodeId": "TestResultSetGetterTypes/Int32_含_DATE_列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1094": {
+  "name": "ResultSet getter｜Int64 列类型匹配（含 TIMESTAMP）",
+  "nodeId": "TestResultSetGetterTypes/Int64_含_TIMESTAMP_列",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1095": {
+  "name": "ResultSet getter｜Float32 列类型匹配",
+  "nodeId": "TestResultSetGetterTypes/Float32",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1096": {
+  "name": "ResultSet getter｜Float64 列类型匹配",
+  "nodeId": "TestResultSetGetterTypes/Float64",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1097": {
+  "name": "ResultSet getter｜String 列类型匹配（含空串）",
+  "nodeId": "TestResultSetGetterTypes/String_含空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1098": {
+  "name": "ResultSet getter｜Bytes 列类型匹配（含内嵌 NUL）",
+  "nodeId": "TestResultSetGetterTypes/Bytes_含内嵌_NUL",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1099": {
+  "name": "ResultSet getter｜用错误 getter 读列",
+  "nodeId": "TestResultSetGetter/用错误_getter_读列_ErrTypeMismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1100": {
+  "name": "ResultSet getter｜读空值",
+  "nodeId": "TestResultSetGetter/读空值_ErrNullValue",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1101": {
+  "name": "ResultSet getter｜列序号 0/-1/n+1",
+  "nodeId": "TestResultSetGetter/列序号_0_-1_n_1_ErrOutOfRange",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1102": {
+  "name": "ResultSet getter｜未 Next 即取值",
+  "nodeId": "TestResultSetGetter/未_Next_即取值_ErrNoCurrentRow",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1103": {
+  "name": "NULL 语义｜NULL 与 0 区分",
+  "nodeId": "TestNullSemantics/NULL_与_0_区分",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1104": {
+  "name": "NULL 语义｜NULL 与 false 区分",
+  "nodeId": "TestNullSemanticsExtra/NULL_与_false",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1105": {
+  "name": "NULL 语义｜NULL 与空串区分",
+  "nodeId": "TestNullSemanticsExtra/NULL_与空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1106": {
+  "name": "NULL 语义｜NULL 与空字节串区分",
+  "nodeId": "TestNullSemanticsExtra/NULL_与空字节串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1107": {
+  "name": "NULL 语义｜Arrow 空值与标量判空一致",
+  "nodeId": "TestNullSemantics/Arrow_空值与标量判空一致",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1108": {
+  "name": "消费模式｜行模式与批次模式结果一致",
+  "nodeId": "TestConsumeMode/行模式与批次模式结果一致",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1109": {
+  "name": "消费模式｜行模式结果集调用 ReadArrowRecordBatch",
+  "nodeId": "TestConsumeMode/行模式结果集调用_ReadArrowRecordBatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1110": {
+  "name": "消费模式｜行模式结果集调用 ReadArrowBatch",
+  "nodeId": "TestConsumeModeExtra/行模式结果集调用_ReadArrowBatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1111": {
+  "name": "消费模式｜批次模式结果集调用 getter",
+  "nodeId": "TestConsumeMode/批次模式结果集调用_getter",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1112": {
+  "name": "消费模式｜批次模式结果集调用 IsNull",
+  "nodeId": "TestConsumeModeExtra/批次模式结果集调用_IsNull",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1113": {
+  "name": "消费模式｜ReadArrowRecordBatch 返回对象",
+  "nodeId": "TestConsumeModeExtra/ReadArrowRecordBatch_返回对象内容",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1114": {
+  "name": "消费模式｜ReadArrowBatch 返回对象",
+  "nodeId": "TestConsumeModeExtra/ReadArrowBatch_返回对象",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1115": {
+  "name": "消费模式｜批次模式 EOF",
+  "nodeId": "TestConsumeMode/批次模式_EOF_io_EOF",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1116": {
+  "name": "消费模式｜跨批次分页（Offset+Limit+BatchSize）",
+  "nodeId": "TestConsumeModeExtra/跨批次分页_Offset_Limit_BatchSize",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1117": {
+  "name": "消费模式｜结果集 Close 后读批次",
+  "nodeId": "TestConsumeModeExtra/结果集_Close_后读批次",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2 结果集接口（列序号从 1、未 Next/模式/类型/空值错误约定）"
+ },
+ "TsFile-1118": {
+  "name": "Query 组合｜TimeRange×TagFilter",
+  "nodeId": "TestQueryCombos/TimeRange_TagFilter",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1119": {
+  "name": "Query 组合｜TimeRange×Offset",
+  "nodeId": "TestQueryCombosExtra/TimeRange_Offset",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1120": {
+  "name": "Query 组合｜TimeRange×Limit",
+  "nodeId": "TestQueryCombosExtra/TimeRange_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1121": {
+  "name": "Query 组合｜TagFilter×Offset",
+  "nodeId": "TestQueryCombosExtra/TagFilter_Offset",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1122": {
+  "name": "Query 组合｜TagFilter×Limit",
+  "nodeId": "TestQueryCombosExtra/TagFilter_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1123": {
+  "name": "Query 组合｜Offset×Limit",
+  "nodeId": "TestQueryCombosExtra/Offset_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1124": {
+  "name": "Query 组合｜TimeRange×TagFilter×Offset",
+  "nodeId": "TestQueryCombosExtra/TimeRange_TagFilter_Offset",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1125": {
+  "name": "Query 组合｜TimeRange×TagFilter×Limit",
+  "nodeId": "TestQueryCombosExtra/TimeRange_TagFilter_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1126": {
+  "name": "Query 组合｜TimeRange×Offset×Limit",
+  "nodeId": "TestQueryCombosExtra/TimeRange_Offset_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1127": {
+  "name": "Query 组合｜TagFilter×Offset×Limit",
+  "nodeId": "TestQueryCombosExtra/TagFilter_Offset_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1128": {
+  "name": "Query 组合｜TimeRange×TagFilter×Offset×Limit",
+  "nodeId": "TestQueryCombos/TimeRange_TagFilter_Offset_Limit",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1129": {
+  "name": "Query 组合｜TimeRange×TagFilter×Offset×Limit×BatchSize",
+  "nodeId": "TestQueryCombos/TimeRange_TagFilter_Offset_Limit_BatchSize",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1130": {
+  "name": "Query 组合｜全条件组合到空结果",
+  "nodeId": "TestQueryCombosExtra/全条件组合到空结果",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §4「时间、Tag 与分页」组合语义（先过滤后分页、跨批次连续计数）"
+ },
+ "TsFile-1131": {
+  "name": "Close 语义｜ResultSet 重复 Close",
+  "nodeId": "TestCloseSemanticsExtra/ResultSet_重复_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1132": {
+  "name": "Close 语义｜Reader 重复 Close",
+  "nodeId": "TestCloseSemanticsExtra/Reader_重复_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1133": {
+  "name": "Close 语义｜Tablet 重复 Close",
+  "nodeId": "TestCloseSemanticsExtra/Tablet_重复_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1134": {
+  "name": "Close 语义｜Writer 重复 Close",
+  "nodeId": "TestCloseSemanticsExtra/Writer_重复_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1135": {
+  "name": "Close 语义｜Reader.Close 使所属结果集失效",
+  "nodeId": "TestCloseSemantics/Reader_Close_使所属结果集失效",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1136": {
+  "name": "Close 语义｜Reader.Close 后已交付 Arrow 对象",
+  "nodeId": "TestCloseSemanticsExtra/Reader_Close_后已交付_Arrow_对象仍可释放",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1137": {
+  "name": "错误模型｜errors.Is 命中哨兵",
+  "nodeId": "TestErrorModel/errors_Is_命中哨兵",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1138": {
+  "name": "错误模型｜errors.As 取 *Error",
+  "nodeId": "TestErrorModel/errors_As_取_Error_Code_Op",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1139": {
+  "name": "错误模型｜ErrNoCurrentRow 命中",
+  "nodeId": "TestErrorModel/ErrNoCurrentRow_命中",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1140": {
+  "name": "错误模型｜ErrWrongResultMode 命中",
+  "nodeId": "TestErrorModel/ErrWrongResultMode_命中",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1141": {
+  "name": "错误模型｜ErrTableNotExist 命中",
+  "nodeId": "TestErrorModelExtra/ErrTableNotExist",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1142": {
+  "name": "错误模型｜ErrColumnNotExist 命中",
+  "nodeId": "TestErrorModelExtra/ErrColumnNotExist",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1143": {
+  "name": "错误模型｜ErrInvalidSchema 命中",
+  "nodeId": "TestErrorModelExtra/ErrInvalidSchema",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1144": {
+  "name": "错误模型｜ErrOverflow 命中",
+  "nodeId": "TestErrorModelExtra/ErrOverflow",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1145": {
+  "name": "错误模型｜ErrTypeMismatch 命中",
+  "nodeId": "TestErrorModelExtra/ErrTypeMismatch",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1146": {
+  "name": "错误模型｜ErrInvalidPath 命中",
+  "nodeId": "TestErrorModelExtra/ErrInvalidPath",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1147": {
+  "name": "错误模型｜错误信息不含未脱敏路径",
+  "nodeId": "TestErrorPathDisclosure/错误信息不含未脱敏路径",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.3 类型与错误约定（*Error{Code,Op}、errors.Is/As、状态哨兵）"
+ },
+ "TsFile-1148": {
+  "name": "稳定性｜反复读写 ≥200 轮无泄漏",
+  "nodeId": "TestRepeatedReadWriteLeak/反复读写_200_轮_无泄漏",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1149": {
+  "name": "稳定性｜多 goroutine 并发读",
+  "nodeId": "TestConcurrentReaders/多_goroutine_并发读_-race_无告警且结果正确",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1150": {
+  "name": "稳定性｜单结果集并发 Close",
+  "nodeId": "TestResultSetConcurrentClose/单结果集_并发_Close",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2/§3.3 资源生命周期与并发约定"
+ },
+ "TsFile-1163": {
+  "name": "NewWriter｜TAG 列名为空串",
+  "nodeId": "TestColumnNameTagEmpty/TAG_列名为空串",
+  "automationType": "ts-go",
+  "plmDescription": "需求 §3.2「名称要求非空且不含 NUL」——TAG 列为空串必须被拒（补齐 TAG 分支，既有空列名用例仅覆盖 FIELD 列）"
+ },
+ "TsFile-1164": {
+  "name": "NewWriter｜纯数字列名读写往返",
+  "nodeId": "TestColumnNameNumeric/纯数字列名_读写往返",
+  "automationType": "ts-go",
+  "plmDescription": "文档对列名只约束「非空且不含 NUL」——纯数字列名应被接受并可按名读回"
+ },
+ "TsFile-1165": {
+  "name": "NewWriter｜含特殊字符与中文列名读写往返",
+  "nodeId": "TestColumnNameSpecialChars/含特殊字符与中文列名_读写往返",
+  "automationType": "ts-go",
+  "plmDescription": "同上——含空格/连字符/点/下划线/括号/中文的列名应被接受并可读回"
+ },
+ "TsFile-1166": {
+  "name": "NewWriter｜大小写混合列名归一小写",
+  "nodeId": "TestColumnNameCaseNormalization/大小写混合列名_归一小写",
+  "automationType": "ts-go",
+  "plmDescription": "列名/表名按小写归一（实现 normalizeIdentifier）——写入用 Device/Value，读回 schema 与查询应见小写名"
+ },
+ "TsFile-1167": {
+  "name": "Query｜查询列名大小写（大写传入）",
+  "nodeId": "TestQueryColumnCaseSensitivity/查询列名大小写_大写传入",
+  "automationType": "ts-go",
+  "plmDescription": "需求未约束查询列名大小写——按实测记录口径：命中则校验结果，报错则记录「查询列名大小写敏感」"
+ },
+ "TsFile-1168": {
+  "name": "Tablet｜TAG 列部分空值",
+  "nodeId": "TestNullMatrixTablet/TAG_列部分空值",
+  "automationType": "ts-go",
+  "plmDescription": "TAG 列部分行为 NULL（未设置）：读回该行 TAG 为 NULL、其余行为 TAG 值"
+ },
+ "TsFile-1169": {
+  "name": "Tablet｜TAG 列全空值",
+  "nodeId": "TestNullMatrixTablet/TAG_列全空值",
+  "automationType": "ts-go",
+  "plmDescription": "TAG 列整列为 NULL：3 行均不设置 TAG"
+ },
+ "TsFile-1170": {
+  "name": "Tablet｜FIELD 列全空值",
+  "nodeId": "TestNullMatrixTablet/FIELD_列全空值",
+  "automationType": "ts-go",
+  "plmDescription": "FIELD 整列为 NULL：3 行均不设置 value"
+ },
+ "TsFile-1171": {
+  "name": "Tablet｜全部列全空值",
+  "nodeId": "TestNullMatrixTablet/全部列全空值",
+  "automationType": "ts-go",
+  "plmDescription": "TAG 与 FIELD 全为 NULL：3 行只写时间戳"
+ },
+ "TsFile-1172": {
+  "name": "Arrow｜空值矩阵（TAG 部分 NULL + FIELD 全 NULL）",
+  "nodeId": "TestNullMatrixArrow/Arrow_空值矩阵_TAG_部分空_FIELD_全空",
+  "automationType": "ts-go",
+  "plmDescription": "同一 Arrow 批次含 TAG 部分 NULL 与 FIELD 全 NULL，读回与标量判空一致"
+ },
+ "TsFile-1173": {
+  "name": "ResultSet｜十类字段逐类型 NULL",
+  "nodeId": "TestNullMatrixTenTypes/十类字段逐类型_NULL",
+  "automationType": "ts-go",
+  "plmDescription": "十类字段（BOOL/INT32/INT64/FLOAT/DOUBLE/TEXT/STRING/BLOB/DATE/TIMESTAMP）逐列 NULL 的判空与取值"
+ },
+ "TsFile-1174": {
+  "name": "Tablet｜FLOAT32 有限极值",
+  "nodeId": "TestFloatLimitsRoundTrip/FLOAT32_有限极值",
+  "automationType": "ts-go",
+  "plmDescription": "FLOAT32 有限极值（MaxFloat32 / 最小正规格数 / -MaxFloat32）写读回逐值一致"
+ },
+ "TsFile-1175": {
+  "name": "Tablet｜FLOAT64 有限极值",
+  "nodeId": "TestFloatLimitsRoundTrip/FLOAT64_有限极值",
+  "automationType": "ts-go",
+  "plmDescription": "FLOAT64 有限极值（MaxFloat64 / 最小正规格数 / -MaxFloat64）写读回逐值一致"
+ },
+ "TsFile-1176": {
+  "name": "Tablet｜TEXT 类型读写往返",
+  "nodeId": "TestTextTypeRoundTrip/TEXT_类型读写往返",
+  "automationType": "ts-go",
+  "plmDescription": "TEXT 列类型（与 STRING 同 Go 类型、列类型不同）的写读回"
+ },
+ "TsFile-1177": {
+  "name": "Tablet｜255 个 FIELD 列",
+  "nodeId": "TestWideColumns/255_个_FIELD_列",
+  "automationType": "ts-go",
+  "plmDescription": "1 TAG + 255 FIELD 的宽表构造、写入与读回"
+ },
+ "TsFile-1178": {
+  "name": "Tablet｜255 个 TAG 列",
+  "nodeId": "TestWideColumns/255_个_TAG_列",
+  "automationType": "ts-go",
+  "plmDescription": "255 TAG + 1 FIELD 的宽表构造、写入与读回"
+ },
+ "TsFile-1179": {
+  "name": "Tablet｜1000 列（记录型）",
+  "nodeId": "TestWideColumns/1000_列_记录型",
+  "automationType": "ts-go",
+  "plmDescription": "列数规模记录型：1 TAG + 1000 FIELD 的构造/写入/读回（需求未约束列数）"
+ },
+ "TsFile-1180": {
+  "name": "Tablet｜万行级写入与文件规模",
+  "nodeId": "TestLargeDataWrite/万行级写入_文件规模记录",
+  "automationType": "ts-go",
+  "plmDescription": "万行级写入（10000 行 × 100KB BLOB ≈ 1GB）验证写入链路可用；口径 A：耗时与文件大小仅记录、不判定"
+ },
+ "TsFile-1181": {
+  "name": "Reader｜万行级读回一致性",
+  "nodeId": "TestLargeDataReadBack/万行级读回一致性",
+  "automationType": "ts-go",
+  "plmDescription": "1GB 文件的行模式与批次模式读回一致性（行数、抽样逐字节、批次与 EOF）"
+ },
+ "TsFile-1182": {
+  "name": "Query｜万行级 Tag 过滤",
+  "nodeId": "TestLargeDataTagFilter/万行级_Tag_过滤",
+  "automationType": "ts-go",
+  "plmDescription": "1GB 数据上按 TAG 过滤的命中正确性（只验结果，不测过滤耗时）"
+ },
+ "TsFile-1183": {
+  "name": "ResultSet｜十类字段边界值大批量往返",
+  "nodeId": "TestAllTypesBoundaryScale/十类字段_边界值_大批量往返",
+  "automationType": "ts-go",
+  "plmDescription": "十类字段在 1200 行规模下的边界值写读回（BOOL 交替、INT32/INT64 Min/Max、FLOAT/DOUBLE ±MaxFloat、TEXT/STRING 空串与普通串、BLOB 变长）"
+ },
+ "TsFile-1184": {
+  "name": "NULL 语义｜空值与零值区分大批量",
+  "nodeId": "TestNullVsZeroScale/空值与零值区分_大批量",
+  "automationType": "ts-go",
+  "plmDescription": "1200 行规模下 0 / false / 空串 / 空字节串 与 NULL 的逐行区分"
+ },
+ "TsFile-1185": {
+  "name": "ResultSet｜字符串值原样往返（大小写/空格/中文）",
+  "nodeId": "TestValueFidelityString/字符串值_大小写与空格中文原样往返",
+  "automationType": "ts-go",
+  "plmDescription": "用户点名场景：写入 AbC 必须读回 AbC（值不得被大小写归一/裁剪），含空串、前后空格、中文与 TAG 值"
+ },
+ "TsFile-1186": {
+  "name": "ResultSet｜数值原样往返（含 -0.0 与极值）",
+  "nodeId": "TestValueFidelityNumeric/数值_原样往返_含负零与极值",
+  "automationType": "ts-go",
+  "plmDescription": "写入 10 读回 10；含 -10/0/2.5/-0.0/MinInt64/MaxInt64，验证符号位与精度不被改写"
+ },
+ "TsFile-1187": {
+  "name": "ResultSet｜BLOB 原样往返（含 NUL / 0xFF）",
+  "nodeId": "TestValueFidelityBlob/BLOB_含_NUL_与_0xFF_原样往返",
+  "automationType": "ts-go",
+  "plmDescription": "BLOB 值含 0x00/0xFF/0x7F/0x80 时逐字节原样往返"
+ },
+ "TsFile-1188": {
+  "name": "ResultSet｜列名归一 vs 值原样（边界对照）",
+  "nodeId": "TestValueFidelityNameVsValueCase/列名归一_但值保持原样",
+  "automationType": "ts-go",
+  "plmDescription": "同一表内证明：列名/表名按小写归一生效，而值的大小写不被改写（AbC 原样返回）"
+ },
+ "TsFile-1189": {
+  "name": "ResultSet｜字符串值符号全集原样往返",
+  "nodeId": "TestValueFidelitySymbols/字符串值_符号全集原样往返",
+  "automationType": "ts-go",
+  "plmDescription": "值内含 ASCII 可打印符号全集、制表/换行/回车、单双引号与反斜杠、全角符号、emoji、中文时，读回逐字符一致"
+ },
+ "TsFile-1190": {
+  "name": "ResultSet｜BLOB 全字节 0x00–0xFF 原样往返",
+  "nodeId": "TestValueFidelityAllBytes/BLOB_全字节_0x00_0xFF_原样往返",
+  "automationType": "ts-go",
+  "plmDescription": "确定性覆盖全部 256 个字节值（每行 256 字节、按行旋转），排除随机字节碰巧通过"
+ }
+}

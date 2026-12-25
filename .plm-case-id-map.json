@@ -1,5 +1,1402 @@
 {
- "nmap": {},
- "revmap": {},
+ "nmap": {
+  "TsFile-828": [
+   "TestNewWriter/path_正常_ASCII_路径"
+  ],
+  "TsFile-829": [
+   "TestNewWriterPathForms/path_含中文路径"
+  ],
+  "TsFile-830": [
+   "TestNewWriterPathForms/path_含空格路径"
+  ],
+  "TsFile-831": [
+   "TestWriterPathBounds/超长路径_单段_255_字节以上"
+  ],
+  "TsFile-832": [
+   "TestNewWriter/path_空字符串"
+  ],
+  "TsFile-833": [
+   "TestNewWriter/path_含内嵌_NUL"
+  ],
+  "TsFile-834": [
+   "TestNewWriter/path_不存在的目录"
+  ],
+  "TsFile-835": [
+   "TestNewWriterPathForms/path_目录路径"
+  ],
+  "TsFile-836": [
+   "TestWriterPathBounds/不可写目录"
+  ],
+  "TsFile-837": [
+   "TestNewWriter/schema_Table_合法名_大小写归一"
+  ],
+  "TsFile-838": [
+   "TestNewWriterSchemaForms/schema_Table_大小写混合"
+  ],
+  "TsFile-839": [
+   "TestNewWriter/schema_Table_空字符串"
+  ],
+  "TsFile-840": [
+   "TestNewWriter/schema_Table_含内嵌_NUL"
+  ],
+  "TsFile-841": [
+   "TestNewWriterSchemaForms/schema_Columns_单列_FIELD"
+  ],
+  "TsFile-842": [
+   "TestNewWriter/schema_Columns_1_TAG_十类_FIELD"
+  ],
+  "TsFile-843": [
+   "TestNewWriter/schema_Columns_空数组"
+  ],
+  "TsFile-844": [
+   "TestNewWriter/某列名为空串"
+  ],
+  "TsFile-845": [
+   "TestNewWriter/列名含_NUL"
+  ],
+  "TsFile-846": [
+   "TestNewWriter/重复列名_同大小写"
+  ],
+  "TsFile-847": [
+   "TestNewWriter/重复列名_大小写不同"
+  ],
+  "TsFile-848": [
+   "TestNewWriter/DataType_VECTOR_6"
+  ],
+  "TsFile-849": [
+   "TestNewWriter/DataType_NULL_TYPE_7"
+  ],
+  "TsFile-850": [
+   "TestNewWriterSchemaForms/DataType_越界_99"
+  ],
+  "TsFile-851": [
+   "TestNewWriterSchemaForms/DataType_负数_-1"
+  ],
+  "TsFile-852": [
+   "TestNewWriterSchemaForms/Category_非法_2"
+  ],
+  "TsFile-853": [
+   "TestNewWriterSchemaForms/Category_-1"
+  ],
+  "TsFile-854": [
+   "TestNewWriter/TAG_列用_INT32"
+  ],
+  "TsFile-855": [
+   "TestNewWriter/options_不传_默认阈值"
+  ],
+  "TsFile-856": [
+   "TestNewWriterOptionsAndPaths/WithMemoryThreshold_1"
+  ],
+  "TsFile-857": [
+   "TestNewWriterOptionsAndPaths/WithMemoryThreshold_128MiB"
+  ],
+  "TsFile-858": [
+   "TestWriterMemoryThresholdBounds/WithMemoryThreshold_MaxUint64"
+  ],
+  "TsFile-859": [
+   "TestNewWriter/WithMemoryThreshold_0"
+  ],
+  "TsFile-860": [
+   "TestNewWriter/options_含_nil"
+  ],
+  "TsFile-861": [
+   "TestWriterMemoryThresholdBounds/多个阈值选项叠加"
+  ],
+  "TsFile-862": [
+   "TestNewWriter/构造后修改原_TableSchema_副本语义"
+  ],
+  "TsFile-863": [
+   "TestNewWriterOptionsAndPaths/同名文件已存在_截断覆盖"
+  ],
+  "TsFile-864": [
+   "TestNewWriterOptionsAndPaths/非法_schema_失败后再构造合法_Writer"
+  ],
+  "TsFile-865": [
+   "TestNewTabletColumnsForms/columns_单列合法"
+  ],
+  "TsFile-866": [
+   "TestNewTabletColumnsForms/columns_多列合法_列名小写归一"
+  ],
+  "TsFile-867": [
+   "TestNewTablet/columns_空数组"
+  ],
+  "TsFile-868": [
+   "TestNewTablet/某列名为空串"
+  ],
+  "TsFile-869": [
+   "TestNewTablet/列名含_NUL"
+  ],
+  "TsFile-870": [
+   "TestNewTabletColumnsForms/重复列名_同大小写"
+  ],
+  "TsFile-871": [
+   "TestNewTabletColumnsForms/重复列名_大小写不同"
+  ],
+  "TsFile-872": [
+   "TestNewTabletColumnsForms/columns_DataType_VECTOR_NULL_TYPE_合并断言三种非法类型"
+  ],
+  "TsFile-873": [
+   "TestNewTabletColumnsForms/columns_DataType_VECTOR_NULL_TYPE_合并断言三种非法类型"
+  ],
+  "TsFile-874": [
+   "TestNewTablet/maxRows_-1"
+  ],
+  "TsFile-875": [
+   "TestNewTablet/maxRows_0"
+  ],
+  "TsFile-876": [
+   "TestNewTablet/maxRows_1_可写_1_行"
+  ],
+  "TsFile-877": [
+   "TestNewTabletBounds/maxRows_2"
+  ],
+  "TsFile-878": [
+   "TestNewTabletColumnsForms/maxRows_2_30_minus_1_超界非法使用_仅记录"
+  ],
+  "TsFile-879": [
+   "TestNewTablet/maxRows_2_30_ErrOverflow"
+  ],
+  "TsFile-880": [
+   "TestNewTabletColumnsForms/maxRows_2_30_plus_1_ErrOverflow"
+  ],
+  "TsFile-881": [
+   "TestNewTabletColumnsForms/Rows_初始值"
+  ],
+  "TsFile-882": [
+   "TestNewTabletColumnsForms/Rows_逐行写入后"
+  ],
+  "TsFile-883": [
+   "TestNewTabletBounds/Rows_关闭后"
+  ],
+  "TsFile-884": [
+   "TestTabletAddTimestamp/row_0"
+  ],
+  "TsFile-885": [
+   "TestTabletAddTimestampBounds/row_maxRows-1"
+  ],
+  "TsFile-886": [
+   "TestTabletAddTimestamp/row_-1"
+  ],
+  "TsFile-887": [
+   "TestTabletAddTimestamp/row_maxRows"
+  ],
+  "TsFile-888": [
+   "TestTabletAddTimestampBounds/ts_MinInt64"
+  ],
+  "TsFile-889": [
+   "TestTabletAddTimestampBounds/ts_0"
+  ],
+  "TsFile-890": [
+   "TestTabletAddTimestampBounds/ts_MaxInt64"
+  ],
+  "TsFile-891": [
+   "TestTabletAddTimestampBounds/关闭后再调用"
+  ],
+  "TsFile-892": [
+   "TestTabletSettersIndexAndType/SetBool_row_neg1"
+  ],
+  "TsFile-893": [
+   "TestTabletSettersIndexAndType/SetBool_row_maxRows"
+  ],
+  "TsFile-894": [
+   "TestTabletSettersIndexAndType/SetBool_column_neg1"
+  ],
+  "TsFile-895": [
+   "TestTabletSettersIndexAndType/SetBool_column_count"
+  ],
+  "TsFile-896": [
+   "TestTabletSettersIndexAndType/SetBool_column_type_mismatch"
+  ],
+  "TsFile-897": [
+   "TestTabletSettersClosed/SetBool_关闭后再调用"
+  ],
+  "TsFile-898": [
+   "TestTabletSettersIndexAndType/SetInt32_row_neg1"
+  ],
+  "TsFile-899": [
+   "TestTabletSettersIndexAndType/SetInt32_row_maxRows"
+  ],
+  "TsFile-900": [
+   "TestTabletSettersIndexAndType/SetInt32_column_neg1"
+  ],
+  "TsFile-901": [
+   "TestTabletSettersIndexAndType/SetInt32_column_count"
+  ],
+  "TsFile-902": [
+   "TestTabletSettersIndexAndType/SetInt32_column_type_mismatch"
+  ],
+  "TsFile-903": [
+   "TestTabletSettersClosed/SetInt32_关闭后再调用"
+  ],
+  "TsFile-904": [
+   "TestTabletSettersIndexAndType/SetInt64_row_neg1"
+  ],
+  "TsFile-905": [
+   "TestTabletSettersIndexAndType/SetInt64_row_maxRows"
+  ],
+  "TsFile-906": [
+   "TestTabletSettersIndexAndType/SetInt64_column_neg1"
+  ],
+  "TsFile-907": [
+   "TestTabletSettersIndexAndType/SetInt64_column_count"
+  ],
+  "TsFile-908": [
+   "TestTabletSettersIndexAndType/SetInt64_column_type_mismatch"
+  ],
+  "TsFile-909": [
+   "TestTabletSettersClosed/SetInt64_关闭后再调用"
+  ],
+  "TsFile-910": [
+   "TestTabletSettersIndexAndType/SetFloat32_row_neg1"
+  ],
+  "TsFile-911": [
+   "TestTabletSettersIndexAndType/SetFloat32_row_maxRows"
+  ],
+  "TsFile-912": [
+   "TestTabletSettersIndexAndType/SetFloat32_column_neg1"
+  ],
+  "TsFile-913": [
+   "TestTabletSettersIndexAndType/SetFloat32_column_count"
+  ],
+  "TsFile-914": [
+   "TestTabletSettersIndexAndType/SetFloat32_column_type_mismatch"
+  ],
+  "TsFile-915": [
+   "TestTabletSettersClosed/SetFloat32_关闭后再调用"
+  ],
+  "TsFile-916": [
+   "TestTabletSettersIndexAndType/SetFloat64_row_neg1"
+  ],
+  "TsFile-917": [
+   "TestTabletSettersIndexAndType/SetFloat64_row_maxRows"
+  ],
+  "TsFile-918": [
+   "TestTabletSettersIndexAndType/SetFloat64_column_neg1"
+  ],
+  "TsFile-919": [
+   "TestTabletSettersIndexAndType/SetFloat64_column_count"
+  ],
+  "TsFile-920": [
+   "TestTabletSettersIndexAndType/SetFloat64_column_type_mismatch"
+  ],
+  "TsFile-921": [
+   "TestTabletSettersClosed/SetFloat64_关闭后再调用"
+  ],
+  "TsFile-922": [
+   "TestTabletSettersIndexAndType/SetString_row_neg1"
+  ],
+  "TsFile-923": [
+   "TestTabletSettersIndexAndType/SetString_row_maxRows"
+  ],
+  "TsFile-924": [
+   "TestTabletSettersIndexAndType/SetString_column_neg1"
+  ],
+  "TsFile-925": [
+   "TestTabletSettersIndexAndType/SetString_column_count"
+  ],
+  "TsFile-926": [
+   "TestTabletSettersIndexAndType/SetString_column_type_mismatch"
+  ],
+  "TsFile-927": [
+   "TestTabletSettersClosed/SetString_关闭后再调用"
+  ],
+  "TsFile-928": [
+   "TestTabletSettersIndexAndType/SetBytes_row_neg1"
+  ],
+  "TsFile-929": [
+   "TestTabletSettersIndexAndType/SetBytes_row_maxRows"
+  ],
+  "TsFile-930": [
+   "TestTabletSettersIndexAndType/SetBytes_column_neg1"
+  ],
+  "TsFile-931": [
+   "TestTabletSettersIndexAndType/SetBytes_column_count"
+  ],
+  "TsFile-932": [
+   "TestTabletSettersIndexAndType/SetBytes_column_type_mismatch"
+  ],
+  "TsFile-933": [
+   "TestTabletSettersClosed/SetBytes_关闭后再调用"
+  ],
+  "TsFile-934": [
+   "TestTabletValueBoundsSingle/SetBool_true_false"
+  ],
+  "TsFile-935": [
+   "TestTabletValueBoundsSingle/SetInt32_MinInt32"
+  ],
+  "TsFile-936": [
+   "TestTabletValueBoundsSingle/SetInt32_MaxInt32"
+  ],
+  "TsFile-937": [
+   "TestTabletValueBoundsSingle/SetInt64_MinInt64"
+  ],
+  "TsFile-938": [
+   "TestTabletValueBoundsSingle/SetInt64_MaxInt64"
+  ],
+  "TsFile-939": [
+   "TestTabletValueBoundsExtra/SetFloat32_正负_Inf"
+  ],
+  "TsFile-940": [
+   "TestTabletValueBoundsExtra/SetFloat64_NaN"
+  ],
+  "TsFile-941": [
+   "TestTabletValueBoundsSingle/SetString_空串"
+  ],
+  "TsFile-942": [
+   "TestTabletValueBounds/SetString_值含内嵌_NUL"
+  ],
+  "TsFile-943": [
+   "TestTabletValueBoundsExtra/SetString_超长_1_MiB"
+  ],
+  "TsFile-944": [
+   "TestTabletValueBoundsSingle/SetBytes_空字节串"
+  ],
+  "TsFile-945": [
+   "TestTabletValueBoundsSingle/SetBytes_内嵌_NUL"
+  ],
+  "TsFile-946": [
+   "TestTabletValueBoundsExtra/SetBytes_超_MaxInt32_长度"
+  ],
+  "TsFile-947": [
+   "TestTabletCloseExtra/重复关闭"
+  ],
+  "TsFile-948": [
+   "TestTabletClosedAndReuse/关闭后_AddTimestamp"
+  ],
+  "TsFile-949": [
+   "TestWriteTableTablet/3_行含_null_往返"
+  ],
+  "TsFile-950": [
+   "TestWriteTableTabletMismatch/Tablet_列数少于表结构"
+  ],
+  "TsFile-951": [
+   "TestWriteTableTabletMismatch/Tablet_列名与表结构不同"
+  ],
+  "TsFile-952": [
+   "TestWriteTableTabletMismatch/Tablet_列序与表结构不同_待实测钉死"
+  ],
+  "TsFile-953": [
+   "TestWriteTableTabletMismatch/Tablet_列类型与表结构不同"
+  ],
+  "TsFile-954": [
+   "TestWriteTableTabletMismatch/tablet_nil"
+  ],
+  "TsFile-955": [
+   "TestWriteTableTabletMismatch/Writer_关闭后调用"
+  ],
+  "TsFile-956": [
+   "TestTabletClosedAndReuse/同一_Tablet_复用到两个_Writer"
+  ],
+  "TsFile-957": [
+   "TestWriteArrowBatchInputs/data_nil_Record"
+  ],
+  "TsFile-958": [
+   "TestWriteArrowBatchInputs/data_nil_Table"
+  ],
+  "TsFile-959": [
+   "TestWriteArrowBatchInputs/data_非_Arrow_类型_int"
+  ],
+  "TsFile-960": [
+   "TestWriteArrowBatchInputs/Writer_关闭后调用"
+  ],
+  "TsFile-961": [
+   "TestWriteArrowBatch/Arrow_列数_表列数_缺_time_列"
+  ],
+  "TsFile-962": [
+   "TestWriteArrowBatch/Arrow_列数_表列数_1"
+  ],
+  "TsFile-963": [
+   "TestWriteArrowBatch/time_列类型为_string"
+  ],
+  "TsFile-964": [
+   "TestWriteArrowBatch/time_列含_null"
+  ],
+  "TsFile-965": [
+   "TestWriteArrowBatchSchemaChecks/schema_含重复列名"
+  ],
+  "TsFile-966": [
+   "TestWriteArrowBatchSchemaChecks/schema_含表结构外的列"
+  ],
+  "TsFile-967": [
+   "TestWriteArrowBatchSchemaChecks/列类型与表结构不符"
+  ],
+  "TsFile-968": [
+   "TestWriteArrowBatch/Record_基本往返_含_1_个_null"
+  ],
+  "TsFile-969": [
+   "TestWriteArrowTableAndOwnership/arrow_Table_写入等价性"
+  ],
+  "TsFile-970": [
+   "TestWriteArrowBatchExtra/多记录_行数一致"
+  ],
+  "TsFile-971": [
+   "TestWriteArrowTableAndOwnership/输入对象所有权_写入后调用方_Release"
+  ],
+  "TsFile-972": [
+   "TestWriteArrowBatchExtra/输入对象_Release_后数据已落盘"
+  ],
+  "TsFile-973": [
+   "TestWriteAddProperty/key_正常值"
+  ],
+  "TsFile-974": [
+   "TestWriteAddProperty/key_空字符串"
+  ],
+  "TsFile-975": [
+   "TestWriteAddProperty/key_含内嵌_NUL_需求只约束非空_NUL_未约束_记录实测行为"
+  ],
+  "TsFile-976": [
+   "TestWriterAddPropertyBounds/key_超长_1_MiB"
+  ],
+  "TsFile-977": [
+   "TestWriteAddProperty/value_正常值_SDK_无属性读取接口_以文件可正常打开验证"
+  ],
+  "TsFile-978": [
+   "TestWriteAddProperty/value_空字节串"
+  ],
+  "TsFile-979": [
+   "TestWriteAddPropertyExtra/value_含内嵌_NUL_按字节写入"
+  ],
+  "TsFile-980": [
+   "TestWriterAddPropertyBounds/value_超长_1_MiB"
+  ],
+  "TsFile-981": [
+   "TestWriterAddPropertyBounds/关闭后调用"
+  ],
+  "TsFile-982": [
+   "TestWriterFlush/写入后_Flush"
+  ],
+  "TsFile-983": [
+   "TestWriterFlush/重复_Flush"
+  ],
+  "TsFile-984": [
+   "TestWriterFlushCloseBounds/未写入即_Flush"
+  ],
+  "TsFile-985": [
+   "TestWriterFlushCloseBounds/关闭后_Flush"
+  ],
+  "TsFile-986": [
+   "TestWriterClose/正常_Close_数据完整可读"
+  ],
+  "TsFile-987": [
+   "TestWriterCloseState/重复_Close"
+  ],
+  "TsFile-988": [
+   "TestWriterCloseState/关闭后_WriteTableTablet"
+  ],
+  "TsFile-989": [
+   "TestWriterCloseState/关闭后_AddProperty"
+  ],
+  "TsFile-990": [
+   "TestWriterCloseBounds/关闭后_Flush"
+  ],
+  "TsFile-991": [
+   "TestNewReader/path_正常文件"
+  ],
+  "TsFile-992": [
+   "TestNewReader/path_不存在文件"
+  ],
+  "TsFile-993": [
+   "TestNewReaderDir/path_目录"
+  ],
+  "TsFile-994": [
+   "TestNewReader/path_空字符串"
+  ],
+  "TsFile-995": [
+   "TestNewReader/path_含内嵌_NUL"
+  ],
+  "TsFile-996": [
+   "TestQueryTable/合法表名"
+  ],
+  "TsFile-997": [
+   "TestQueryTableCaseInsensitive/表名大小写不同"
+  ],
+  "TsFile-998": [
+   "TestQueryTable/不存在的表"
+  ],
+  "TsFile-999": [
+   "TestQueryTable/空字符串"
+  ],
+  "TsFile-1000": [
+   "TestQueryTable/含内嵌_NUL"
+  ],
+  "TsFile-1001": [
+   "TestQueryColumns/单列合法"
+  ],
+  "TsFile-1002": [
+   "TestQueryColumnsExtra/多列合法_顺序保持"
+  ],
+  "TsFile-1003": [
+   "TestQueryColumns/不存在的列"
+  ],
+  "TsFile-1004": [
+   "TestQueryColumns/空数组"
+  ],
+  "TsFile-1005": [
+   "TestQueryColumns/数组含空字符串"
+  ],
+  "TsFile-1006": [
+   "TestQueryColumns/数组含内嵌_NUL"
+  ],
+  "TsFile-1007": [
+   "TestQueryColumnsExtra/数组含重复列_待实测钉死"
+  ],
+  "TsFile-1008": [
+   "TestQueryColumnsCountBound/列数超_int32_上限"
+  ],
+  "TsFile-1009": [
+   "TestQueryOptions/不传_option_全时段_无限行_行模式"
+  ],
+  "TsFile-1010": [
+   "TestQueryOptions/options_含_nil"
+  ],
+  "TsFile-1011": [
+   "TestQueryOptionsOrderIndependent/同一选项集不同顺序传入"
+  ],
+  "TsFile-1012": [
+   "TestWithTimeRange/不传时间范围_默认全时段"
+  ],
+  "TsFile-1013": [
+   "TestWithTimeRange/start_end_闭区间"
+  ],
+  "TsFile-1014": [
+   "TestWithTimeRangeExtra/start_end"
+  ],
+  "TsFile-1015": [
+   "TestWithTimeRange/start_end_倒置区间_空结果"
+  ],
+  "TsFile-1016": [
+   "TestWithTimeRangeExtra/start_MinInt64_end_MaxInt64"
+  ],
+  "TsFile-1017": [
+   "TestWithTimeRangeExtra/范围外_无命中"
+  ],
+  "TsFile-1018": [
+   "TestWithTimeRangeExtra/与_WithOffset_组合"
+  ],
+  "TsFile-1019": [
+   "TestWithTimeRange/时间范围_TagFilter_交集"
+  ],
+  "TsFile-1020": [
+   "TestWithOffsetExtra/offset_0"
+  ],
+  "TsFile-1021": [
+   "TestWithOffset/offset_1_跳过首行"
+  ],
+  "TsFile-1022": [
+   "TestWithOffsetExtra/offset_行数"
+  ],
+  "TsFile-1023": [
+   "TestWithOffset/offset_-1"
+  ],
+  "TsFile-1024": [
+   "TestQueryOffsetLimitBounds/offset_MaxInt32"
+  ],
+  "TsFile-1025": [
+   "TestWithOffsetExtra/offset_MaxInt32_1"
+  ],
+  "TsFile-1026": [
+   "TestWithLimit/limit_1"
+  ],
+  "TsFile-1027": [
+   "TestWithLimit/limit_0_空结果且无错误"
+  ],
+  "TsFile-1028": [
+   "TestWithLimit/limit_-1_不限"
+  ],
+  "TsFile-1029": [
+   "TestWithLimitExtra/limit_-2_按不限处理"
+  ],
+  "TsFile-1030": [
+   "TestWithLimitExtra/limit_行数"
+  ],
+  "TsFile-1031": [
+   "TestQueryOffsetLimitBounds/limit_MaxInt32"
+  ],
+  "TsFile-1032": [
+   "TestWithLimitExtra/limit_MaxInt32_1"
+  ],
+  "TsFile-1033": [
+   "TestOffsetAndLimit/Offset_与_Limit_同时使用"
+  ],
+  "TsFile-1034": [
+   "TestOffsetLimitExtra/Offset_Limit_大于结果集"
+  ],
+  "TsFile-1035": [
+   "TestWithBatchSize/batchSize_0_行模式可用"
+  ],
+  "TsFile-1036": [
+   "TestWithBatchSizeExtra/batchSize_-1_按行模式"
+  ],
+  "TsFile-1037": [
+   "TestWithBatchSizeExtra/batchSize_1"
+  ],
+  "TsFile-1038": [
+   "TestWithBatchSizeExtra/batchSize_行数_不足一批"
+  ],
+  "TsFile-1039": [
+   "TestWithBatchSizeExtra/batchSize_MaxInt32"
+  ],
+  "TsFile-1040": [
+   "TestWithBatchSizeExtra/batchSize_MaxInt32_1"
+  ],
+  "TsFile-1041": [
+   "TestWithBatchSize/批次循环到_io_EOF"
+  ],
+  "TsFile-1042": [
+   "TestWithBatchSizeExtra/尾批次行数"
+  ],
+  "TsFile-1043": [
+   "TestTagFilterConstruct/filter_nil"
+  ],
+  "TsFile-1045": [
+   "TestTagFilterConstruct/列名为空串"
+  ],
+  "TsFile-1046": [
+   "TestTagFilterConstruct/列名含_NUL"
+  ],
+  "TsFile-1047": [
+   "TestTagFilterConstruct/值含_NUL"
+  ],
+  "TsFile-1048": [
+   "TestTagFilterConstruct/Between_lower_upper"
+  ],
+  "TsFile-1049": [
+   "TestTagFilterConstructExtra/Between_的_upper_含_NUL"
+  ],
+  "TsFile-1050": [
+   "TestTagFilterConstructExtra/Not_nil"
+  ],
+  "TsFile-1051": [
+   "TestTagFilterConstructExtra/And_合法_nil"
+  ],
+  "TsFile-1052": [
+   "TestTagFilterOperators/Eq_命中"
+  ],
+  "TsFile-1053": [
+   "TestTagFilterOperators/Neq"
+  ],
+  "TsFile-1054": [
+   "TestTagFilterOperatorsExtra/Lt"
+  ],
+  "TsFile-1055": [
+   "TestTagFilterOperatorsExtra/Lte"
+  ],
+  "TsFile-1056": [
+   "TestTagFilterOperatorsExtra/Gt"
+  ],
+  "TsFile-1057": [
+   "TestTagFilterOperatorsExtra/Gte"
+  ],
+  "TsFile-1058": [
+   "TestTagFilterOperatorsExtra/Between"
+  ],
+  "TsFile-1059": [
+   "TestTagFilterOperatorsExtra/不存在的值"
+  ],
+  "TsFile-1060": [
+   "TestTagFilterInvalid/对_FIELD_列构造_Eq"
+  ],
+  "TsFile-1061": [
+   "TestTagFilterInvalid/不存在的列"
+  ],
+  "TsFile-1062": [
+   "TestTagFilterInvalidExtra/值类型与列不匹配"
+  ],
+  "TsFile-1063": [
+   "TestTagFilterCombine/And"
+  ],
+  "TsFile-1064": [
+   "TestTagFilterCombine/Or"
+  ],
+  "TsFile-1065": [
+   "TestTagFilterCombine/Not"
+  ],
+  "TsFile-1066": [
+   "TestTagFilterNestedExtra/And_Or_Not_深度_3_嵌套"
+  ],
+  "TsFile-1067": [
+   "TestGetTableSchema/合法表名"
+  ],
+  "TsFile-1068": [
+   "TestGetTableSchemaExtra/表名大小写不同"
+  ],
+  "TsFile-1069": [
+   "TestGetTableSchema/不存在的表"
+  ],
+  "TsFile-1070": [
+   "TestGetTableSchemaExtra/空字符串"
+  ],
+  "TsFile-1071": [
+   "TestGetTableSchemaExtra/含内嵌_NUL"
+  ],
+  "TsFile-1072": [
+   "TestGetAllTableSchemasExtra/单表文件"
+  ],
+  "TsFile-1074": [
+   "TestGetAllTableSchemasExtra/只建表未写数据_Go_写接口最小文件"
+  ],
+  "TsFile-1075": [
+   "TestGetAllTableSchemasExtra/Reader_Close_后已返回_Schema_仍可用"
+  ],
+  "TsFile-1076": [
+   "TestResultSetNext/逐行读取顺序与行数"
+  ],
+  "TsFile-1077": [
+   "TestResultSetNext/读到末尾返回_false_nil"
+  ],
+  "TsFile-1078": [
+   "TestResultSetNextExtra/关闭后调用"
+  ],
+  "TsFile-1079": [
+   "TestResultSetNext/批次模式结果集调用_Next"
+  ],
+  "TsFile-1080": [
+   "TestResultSetMetadataExtra/列顺序与查询列一致"
+  ],
+  "TsFile-1081": [
+   "TestResultSetMetadataExtra/时间戳列_第_1_列"
+  ],
+  "TsFile-1082": [
+   "TestResultSetMetadataBoundsExtra/副本隔离"
+  ],
+  "TsFile-1083": [
+   "TestResultSetMetadataBoundsExtra/关闭后调用"
+  ],
+  "TsFile-1084": [
+   "TestResultSetIsNullExtra/列_1_时间戳"
+  ],
+  "TsFile-1085": [
+   "TestResultSetIsNullExtra/列_n_末列"
+  ],
+  "TsFile-1086": [
+   "TestResultSetIsNull/列_0"
+  ],
+  "TsFile-1087": [
+   "TestResultSetIsNullExtra/列_-1"
+  ],
+  "TsFile-1088": [
+   "TestResultSetIsNull/列_n_1_结果列为_time_value_n_2"
+  ],
+  "TsFile-1089": [
+   "TestResultSetIsNull/未_Next_即调用"
+  ],
+  "TsFile-1090": [
+   "TestResultSetIsNullExtra/批次模式结果集上调用_IsNull"
+  ],
+  "TsFile-1091": [
+   "TestResultSetIsNullExtra/关闭后调用"
+  ],
+  "TsFile-1092": [
+   "TestResultSetGetterTypes/Bool"
+  ],
+  "TsFile-1093": [
+   "TestResultSetGetterTypes/Int32_含_DATE_列"
+  ],
+  "TsFile-1094": [
+   "TestResultSetGetterTypes/Int64_含_TIMESTAMP_列"
+  ],
+  "TsFile-1095": [
+   "TestResultSetGetterTypes/Float32"
+  ],
+  "TsFile-1096": [
+   "TestResultSetGetterTypes/Float64"
+  ],
+  "TsFile-1097": [
+   "TestResultSetGetterTypes/String_含空串"
+  ],
+  "TsFile-1098": [
+   "TestResultSetGetterTypes/Bytes_含内嵌_NUL"
+  ],
+  "TsFile-1099": [
+   "TestResultSetGetter/用错误_getter_读列_ErrTypeMismatch"
+  ],
+  "TsFile-1100": [
+   "TestResultSetGetter/读空值_ErrNullValue"
+  ],
+  "TsFile-1101": [
+   "TestResultSetGetter/列序号_0_-1_n_1_ErrOutOfRange"
+  ],
+  "TsFile-1102": [
+   "TestResultSetGetter/未_Next_即取值_ErrNoCurrentRow"
+  ],
+  "TsFile-1103": [
+   "TestNullSemantics/NULL_与_0_区分"
+  ],
+  "TsFile-1104": [
+   "TestNullSemanticsExtra/NULL_与_false"
+  ],
+  "TsFile-1105": [
+   "TestNullSemanticsExtra/NULL_与空串"
+  ],
+  "TsFile-1106": [
+   "TestNullSemanticsExtra/NULL_与空字节串"
+  ],
+  "TsFile-1107": [
+   "TestNullSemantics/Arrow_空值与标量判空一致"
+  ],
+  "TsFile-1108": [
+   "TestConsumeMode/行模式与批次模式结果一致"
+  ],
+  "TsFile-1109": [
+   "TestConsumeMode/行模式结果集调用_ReadArrowRecordBatch"
+  ],
+  "TsFile-1110": [
+   "TestConsumeModeExtra/行模式结果集调用_ReadArrowBatch"
+  ],
+  "TsFile-1111": [
+   "TestConsumeMode/批次模式结果集调用_getter"
+  ],
+  "TsFile-1112": [
+   "TestConsumeModeExtra/批次模式结果集调用_IsNull"
+  ],
+  "TsFile-1113": [
+   "TestConsumeModeExtra/ReadArrowRecordBatch_返回对象内容"
+  ],
+  "TsFile-1114": [
+   "TestConsumeModeExtra/ReadArrowBatch_返回对象"
+  ],
+  "TsFile-1115": [
+   "TestConsumeMode/批次模式_EOF_io_EOF"
+  ],
+  "TsFile-1116": [
+   "TestConsumeModeExtra/跨批次分页_Offset_Limit_BatchSize"
+  ],
+  "TsFile-1117": [
+   "TestConsumeModeExtra/结果集_Close_后读批次"
+  ],
+  "TsFile-1118": [
+   "TestQueryCombos/TimeRange_TagFilter"
+  ],
+  "TsFile-1119": [
+   "TestQueryCombosExtra/TimeRange_Offset"
+  ],
+  "TsFile-1120": [
+   "TestQueryCombosExtra/TimeRange_Limit"
+  ],
+  "TsFile-1121": [
+   "TestQueryCombosExtra/TagFilter_Offset"
+  ],
+  "TsFile-1122": [
+   "TestQueryCombosExtra/TagFilter_Limit"
+  ],
+  "TsFile-1123": [
+   "TestQueryCombosExtra/Offset_Limit"
+  ],
+  "TsFile-1124": [
+   "TestQueryCombosExtra/TimeRange_TagFilter_Offset"
+  ],
+  "TsFile-1125": [
+   "TestQueryCombosExtra/TimeRange_TagFilter_Limit"
+  ],
+  "TsFile-1126": [
+   "TestQueryCombosExtra/TimeRange_Offset_Limit"
+  ],
+  "TsFile-1127": [
+   "TestQueryCombosExtra/TagFilter_Offset_Limit"
+  ],
+  "TsFile-1128": [
+   "TestQueryCombos/TimeRange_TagFilter_Offset_Limit"
+  ],
+  "TsFile-1129": [
+   "TestQueryCombos/TimeRange_TagFilter_Offset_Limit_BatchSize"
+  ],
+  "TsFile-1130": [
+   "TestQueryCombosExtra/全条件组合到空结果"
+  ],
+  "TsFile-1131": [
+   "TestCloseSemanticsExtra/ResultSet_重复_Close"
+  ],
+  "TsFile-1132": [
+   "TestCloseSemanticsExtra/Reader_重复_Close"
+  ],
+  "TsFile-1133": [
+   "TestCloseSemanticsExtra/Tablet_重复_Close"
+  ],
+  "TsFile-1134": [
+   "TestCloseSemanticsExtra/Writer_重复_Close"
+  ],
+  "TsFile-1135": [
+   "TestCloseSemantics/Reader_Close_使所属结果集失效"
+  ],
+  "TsFile-1136": [
+   "TestCloseSemanticsExtra/Reader_Close_后已交付_Arrow_对象仍可释放"
+  ],
+  "TsFile-1137": [
+   "TestErrorModel/errors_Is_命中哨兵"
+  ],
+  "TsFile-1138": [
+   "TestErrorModel/errors_As_取_Error_Code_Op"
+  ],
+  "TsFile-1139": [
+   "TestErrorModel/ErrNoCurrentRow_命中"
+  ],
+  "TsFile-1140": [
+   "TestErrorModel/ErrWrongResultMode_命中"
+  ],
+  "TsFile-1141": [
+   "TestErrorModelExtra/ErrTableNotExist"
+  ],
+  "TsFile-1142": [
+   "TestErrorModelExtra/ErrColumnNotExist"
+  ],
+  "TsFile-1143": [
+   "TestErrorModelExtra/ErrInvalidSchema"
+  ],
+  "TsFile-1144": [
+   "TestErrorModelExtra/ErrOverflow"
+  ],
+  "TsFile-1145": [
+   "TestErrorModelExtra/ErrTypeMismatch"
+  ],
+  "TsFile-1146": [
+   "TestErrorModelExtra/ErrInvalidPath"
+  ],
+  "TsFile-1147": [
+   "TestErrorPathDisclosure/错误信息不含未脱敏路径"
+  ],
+  "TsFile-1148": [
+   "TestRepeatedReadWriteLeak/反复读写_200_轮_无泄漏"
+  ],
+  "TsFile-1149": [
+   "TestConcurrentReaders/多_goroutine_并发读_-race_无告警且结果正确"
+  ],
+  "TsFile-1150": [
+   "TestResultSetConcurrentClose/单结果集_并发_Close"
+  ],
+  "TsFile-1163": [
+   "TestColumnNameTagEmpty/TAG_列名为空串"
+  ],
+  "TsFile-1164": [
+   "TestColumnNameNumeric/纯数字列名_读写往返"
+  ],
+  "TsFile-1165": [
+   "TestColumnNameSpecialChars/含特殊字符与中文列名_读写往返"
+  ],
+  "TsFile-1166": [
+   "TestColumnNameCaseNormalization/大小写混合列名_归一小写"
+  ],
+  "TsFile-1167": [
+   "TestQueryColumnCaseSensitivity/查询列名大小写_大写传入"
+  ],
+  "TsFile-1168": [
+   "TestNullMatrixTablet/TAG_列部分空值"
+  ],
+  "TsFile-1169": [
+   "TestNullMatrixTablet/TAG_列全空值"
+  ],
+  "TsFile-1170": [
+   "TestNullMatrixTablet/FIELD_列全空值"
+  ],
+  "TsFile-1171": [
+   "TestNullMatrixTablet/全部列全空值"
+  ],
+  "TsFile-1172": [
+   "TestNullMatrixArrow/Arrow_空值矩阵_TAG_部分空_FIELD_全空"
+  ],
+  "TsFile-1173": [
+   "TestNullMatrixTenTypes/十类字段逐类型_NULL"
+  ],
+  "TsFile-1174": [
+   "TestFloatLimitsRoundTrip/FLOAT32_有限极值"
+  ],
+  "TsFile-1175": [
+   "TestFloatLimitsRoundTrip/FLOAT64_有限极值"
+  ],
+  "TsFile-1176": [
+   "TestTextTypeRoundTrip/TEXT_类型读写往返"
+  ],
+  "TsFile-1177": [
+   "TestWideColumns/255_个_FIELD_列"
+  ],
+  "TsFile-1178": [
+   "TestWideColumns/255_个_TAG_列"
+  ],
+  "TsFile-1179": [
+   "TestWideColumns/1000_列_记录型"
+  ],
+  "TsFile-1180": [
+   "TestLargeDataWrite/万行级写入_文件规模记录"
+  ],
+  "TsFile-1181": [
+   "TestLargeDataReadBack/万行级读回一致性"
+  ],
+  "TsFile-1182": [
+   "TestLargeDataTagFilter/万行级_Tag_过滤"
+  ],
+  "TsFile-1183": [
+   "TestAllTypesBoundaryScale/十类字段_边界值_大批量往返"
+  ],
+  "TsFile-1184": [
+   "TestNullVsZeroScale/空值与零值区分_大批量"
+  ],
+  "TsFile-1185": [
+   "TestValueFidelityString/字符串值_大小写与空格中文原样往返"
+  ],
+  "TsFile-1186": [
+   "TestValueFidelityNumeric/数值_原样往返_含负零与极值"
+  ],
+  "TsFile-1187": [
+   "TestValueFidelityBlob/BLOB_含_NUL_与_0xFF_原样往返"
+  ],
+  "TsFile-1188": [
+   "TestValueFidelityNameVsValueCase/列名归一_但值保持原样"
+  ],
+  "TsFile-1189": [
+   "TestValueFidelitySymbols/字符串值_符号全集原样往返"
+  ],
+  "TsFile-1190": [
+   "TestValueFidelityAllBytes/BLOB_全字节_0x00_0xFF_原样往返"
+  ]
+ },
+ "revmap": {
+  "TestNewWriter/path_正常_ASCII_路径": "TsFile-828",
+  "TestNewWriterPathForms/path_含中文路径": "TsFile-829",
+  "TestNewWriterPathForms/path_含空格路径": "TsFile-830",
+  "TestWriterPathBounds/超长路径_单段_255_字节以上": "TsFile-831",
+  "TestNewWriter/path_空字符串": "TsFile-832",
+  "TestNewWriter/path_含内嵌_NUL": "TsFile-833",
+  "TestNewWriter/path_不存在的目录": "TsFile-834",
+  "TestNewWriterPathForms/path_目录路径": "TsFile-835",
+  "TestWriterPathBounds/不可写目录": "TsFile-836",
+  "TestNewWriter/schema_Table_合法名_大小写归一": "TsFile-837",
+  "TestNewWriterSchemaForms/schema_Table_大小写混合": "TsFile-838",
+  "TestNewWriter/schema_Table_空字符串": "TsFile-839",
+  "TestNewWriter/schema_Table_含内嵌_NUL": "TsFile-840",
+  "TestNewWriterSchemaForms/schema_Columns_单列_FIELD": "TsFile-841",
+  "TestNewWriter/schema_Columns_1_TAG_十类_FIELD": "TsFile-842",
+  "TestNewWriter/schema_Columns_空数组": "TsFile-843",
+  "TestNewWriter/某列名为空串": "TsFile-844",
+  "TestNewWriter/列名含_NUL": "TsFile-845",
+  "TestNewWriter/重复列名_同大小写": "TsFile-846",
+  "TestNewWriter/重复列名_大小写不同": "TsFile-847",
+  "TestNewWriter/DataType_VECTOR_6": "TsFile-848",
+  "TestNewWriter/DataType_NULL_TYPE_7": "TsFile-849",
+  "TestNewWriterSchemaForms/DataType_越界_99": "TsFile-850",
+  "TestNewWriterSchemaForms/DataType_负数_-1": "TsFile-851",
+  "TestNewWriterSchemaForms/Category_非法_2": "TsFile-852",
+  "TestNewWriterSchemaForms/Category_-1": "TsFile-853",
+  "TestNewWriter/TAG_列用_INT32": "TsFile-854",
+  "TestNewWriter/options_不传_默认阈值": "TsFile-855",
+  "TestNewWriterOptionsAndPaths/WithMemoryThreshold_1": "TsFile-856",
+  "TestNewWriterOptionsAndPaths/WithMemoryThreshold_128MiB": "TsFile-857",
+  "TestWriterMemoryThresholdBounds/WithMemoryThreshold_MaxUint64": "TsFile-858",
+  "TestNewWriter/WithMemoryThreshold_0": "TsFile-859",
+  "TestNewWriter/options_含_nil": "TsFile-860",
+  "TestWriterMemoryThresholdBounds/多个阈值选项叠加": "TsFile-861",
+  "TestNewWriter/构造后修改原_TableSchema_副本语义": "TsFile-862",
+  "TestNewWriterOptionsAndPaths/同名文件已存在_截断覆盖": "TsFile-863",
+  "TestNewWriterOptionsAndPaths/非法_schema_失败后再构造合法_Writer": "TsFile-864",
+  "TestNewTabletColumnsForms/columns_单列合法": "TsFile-865",
+  "TestNewTabletColumnsForms/columns_多列合法_列名小写归一": "TsFile-866",
+  "TestNewTablet/columns_空数组": "TsFile-867",
+  "TestNewTablet/某列名为空串": "TsFile-868",
+  "TestNewTablet/列名含_NUL": "TsFile-869",
+  "TestNewTabletColumnsForms/重复列名_同大小写": "TsFile-870",
+  "TestNewTabletColumnsForms/重复列名_大小写不同": "TsFile-871",
+  "TestNewTabletColumnsForms/columns_DataType_VECTOR_NULL_TYPE_合并断言三种非法类型": "TsFile-873",
+  "TestNewTablet/maxRows_-1": "TsFile-874",
+  "TestNewTablet/maxRows_0": "TsFile-875",
+  "TestNewTablet/maxRows_1_可写_1_行": "TsFile-876",
+  "TestNewTabletBounds/maxRows_2": "TsFile-877",
+  "TestNewTabletColumnsForms/maxRows_2_30_minus_1_超界非法使用_仅记录": "TsFile-878",
+  "TestNewTablet/maxRows_2_30_ErrOverflow": "TsFile-879",
+  "TestNewTabletColumnsForms/maxRows_2_30_plus_1_ErrOverflow": "TsFile-880",
+  "TestNewTabletColumnsForms/Rows_初始值": "TsFile-881",
+  "TestNewTabletColumnsForms/Rows_逐行写入后": "TsFile-882",
+  "TestNewTabletBounds/Rows_关闭后": "TsFile-883",
+  "TestTabletAddTimestamp/row_0": "TsFile-884",
+  "TestTabletAddTimestampBounds/row_maxRows-1": "TsFile-885",
+  "TestTabletAddTimestamp/row_-1": "TsFile-886",
+  "TestTabletAddTimestamp/row_maxRows": "TsFile-887",
+  "TestTabletAddTimestampBounds/ts_MinInt64": "TsFile-888",
+  "TestTabletAddTimestampBounds/ts_0": "TsFile-889",
+  "TestTabletAddTimestampBounds/ts_MaxInt64": "TsFile-890",
+  "TestTabletAddTimestampBounds/关闭后再调用": "TsFile-891",
+  "TestTabletSettersIndexAndType/SetBool_row_neg1": "TsFile-892",
+  "TestTabletSettersIndexAndType/SetBool_row_maxRows": "TsFile-893",
+  "TestTabletSettersIndexAndType/SetBool_column_neg1": "TsFile-894",
+  "TestTabletSettersIndexAndType/SetBool_column_count": "TsFile-895",
+  "TestTabletSettersIndexAndType/SetBool_column_type_mismatch": "TsFile-896",
+  "TestTabletSettersClosed/SetBool_关闭后再调用": "TsFile-897",
+  "TestTabletSettersIndexAndType/SetInt32_row_neg1": "TsFile-898",
+  "TestTabletSettersIndexAndType/SetInt32_row_maxRows": "TsFile-899",
+  "TestTabletSettersIndexAndType/SetInt32_column_neg1": "TsFile-900",
+  "TestTabletSettersIndexAndType/SetInt32_column_count": "TsFile-901",
+  "TestTabletSettersIndexAndType/SetInt32_column_type_mismatch": "TsFile-902",
+  "TestTabletSettersClosed/SetInt32_关闭后再调用": "TsFile-903",
+  "TestTabletSettersIndexAndType/SetInt64_row_neg1": "TsFile-904",
+  "TestTabletSettersIndexAndType/SetInt64_row_maxRows": "TsFile-905",
+  "TestTabletSettersIndexAndType/SetInt64_column_neg1": "TsFile-906",
+  "TestTabletSettersIndexAndType/SetInt64_column_count": "TsFile-907",
+  "TestTabletSettersIndexAndType/SetInt64_column_type_mismatch": "TsFile-908",
+  "TestTabletSettersClosed/SetInt64_关闭后再调用": "TsFile-909",
+  "TestTabletSettersIndexAndType/SetFloat32_row_neg1": "TsFile-910",
+  "TestTabletSettersIndexAndType/SetFloat32_row_maxRows": "TsFile-911",
+  "TestTabletSettersIndexAndType/SetFloat32_column_neg1": "TsFile-912",
+  "TestTabletSettersIndexAndType/SetFloat32_column_count": "TsFile-913",
+  "TestTabletSettersIndexAndType/SetFloat32_column_type_mismatch": "TsFile-914",
+  "TestTabletSettersClosed/SetFloat32_关闭后再调用": "TsFile-915",
+  "TestTabletSettersIndexAndType/SetFloat64_row_neg1": "TsFile-916",
+  "TestTabletSettersIndexAndType/SetFloat64_row_maxRows": "TsFile-917",
+  "TestTabletSettersIndexAndType/SetFloat64_column_neg1": "TsFile-918",
+  "TestTabletSettersIndexAndType/SetFloat64_column_count": "TsFile-919",
+  "TestTabletSettersIndexAndType/SetFloat64_column_type_mismatch": "TsFile-920",
+  "TestTabletSettersClosed/SetFloat64_关闭后再调用": "TsFile-921",
+  "TestTabletSettersIndexAndType/SetString_row_neg1": "TsFile-922",
+  "TestTabletSettersIndexAndType/SetString_row_maxRows": "TsFile-923",
+  "TestTabletSettersIndexAndType/SetString_column_neg1": "TsFile-924",
+  "TestTabletSettersIndexAndType/SetString_column_count": "TsFile-925",
+  "TestTabletSettersIndexAndType/SetString_column_type_mismatch": "TsFile-926",
+  "TestTabletSettersClosed/SetString_关闭后再调用": "TsFile-927",
+  "TestTabletSettersIndexAndType/SetBytes_row_neg1": "TsFile-928",
+  "TestTabletSettersIndexAndType/SetBytes_row_maxRows": "TsFile-929",
+  "TestTabletSettersIndexAndType/SetBytes_column_neg1": "TsFile-930",
+  "TestTabletSettersIndexAndType/SetBytes_column_count": "TsFile-931",
+  "TestTabletSettersIndexAndType/SetBytes_column_type_mismatch": "TsFile-932",
+  "TestTabletSettersClosed/SetBytes_关闭后再调用": "TsFile-933",
+  "TestTabletValueBoundsSingle/SetBool_true_false": "TsFile-934",
+  "TestTabletValueBoundsSingle/SetInt32_MinInt32": "TsFile-935",
+  "TestTabletValueBoundsSingle/SetInt32_MaxInt32": "TsFile-936",
+  "TestTabletValueBoundsSingle/SetInt64_MinInt64": "TsFile-937",
+  "TestTabletValueBoundsSingle/SetInt64_MaxInt64": "TsFile-938",
+  "TestTabletValueBoundsExtra/SetFloat32_正负_Inf": "TsFile-939",
+  "TestTabletValueBoundsExtra/SetFloat64_NaN": "TsFile-940",
+  "TestTabletValueBoundsSingle/SetString_空串": "TsFile-941",
+  "TestTabletValueBounds/SetString_值含内嵌_NUL": "TsFile-942",
+  "TestTabletValueBoundsExtra/SetString_超长_1_MiB": "TsFile-943",
+  "TestTabletValueBoundsSingle/SetBytes_空字节串": "TsFile-944",
+  "TestTabletValueBoundsSingle/SetBytes_内嵌_NUL": "TsFile-945",
+  "TestTabletValueBoundsExtra/SetBytes_超_MaxInt32_长度": "TsFile-946",
+  "TestTabletCloseExtra/重复关闭": "TsFile-947",
+  "TestTabletClosedAndReuse/关闭后_AddTimestamp": "TsFile-948",
+  "TestWriteTableTablet/3_行含_null_往返": "TsFile-949",
+  "TestWriteTableTabletMismatch/Tablet_列数少于表结构": "TsFile-950",
+  "TestWriteTableTabletMismatch/Tablet_列名与表结构不同": "TsFile-951",
+  "TestWriteTableTabletMismatch/Tablet_列序与表结构不同_待实测钉死": "TsFile-952",
+  "TestWriteTableTabletMismatch/Tablet_列类型与表结构不同": "TsFile-953",
+  "TestWriteTableTabletMismatch/tablet_nil": "TsFile-954",
+  "TestWriteTableTabletMismatch/Writer_关闭后调用": "TsFile-955",
+  "TestTabletClosedAndReuse/同一_Tablet_复用到两个_Writer": "TsFile-956",
+  "TestWriteArrowBatchInputs/data_nil_Record": "TsFile-957",
+  "TestWriteArrowBatchInputs/data_nil_Table": "TsFile-958",
+  "TestWriteArrowBatchInputs/data_非_Arrow_类型_int": "TsFile-959",
+  "TestWriteArrowBatchInputs/Writer_关闭后调用": "TsFile-960",
+  "TestWriteArrowBatch/Arrow_列数_表列数_缺_time_列": "TsFile-961",
+  "TestWriteArrowBatch/Arrow_列数_表列数_1": "TsFile-962",
+  "TestWriteArrowBatch/time_列类型为_string": "TsFile-963",
+  "TestWriteArrowBatch/time_列含_null": "TsFile-964",
+  "TestWriteArrowBatchSchemaChecks/schema_含重复列名": "TsFile-965",
+  "TestWriteArrowBatchSchemaChecks/schema_含表结构外的列": "TsFile-966",
+  "TestWriteArrowBatchSchemaChecks/列类型与表结构不符": "TsFile-967",
+  "TestWriteArrowBatch/Record_基本往返_含_1_个_null": "TsFile-968",
+  "TestWriteArrowTableAndOwnership/arrow_Table_写入等价性": "TsFile-969",
+  "TestWriteArrowBatchExtra/多记录_行数一致": "TsFile-970",
+  "TestWriteArrowTableAndOwnership/输入对象所有权_写入后调用方_Release": "TsFile-971",
+  "TestWriteArrowBatchExtra/输入对象_Release_后数据已落盘": "TsFile-972",
+  "TestWriteAddProperty/key_正常值": "TsFile-973",
+  "TestWriteAddProperty/key_空字符串": "TsFile-974",
+  "TestWriteAddProperty/key_含内嵌_NUL_需求只约束非空_NUL_未约束_记录实测行为": "TsFile-975",
+  "TestWriterAddPropertyBounds/key_超长_1_MiB": "TsFile-976",
+  "TestWriteAddProperty/value_正常值_SDK_无属性读取接口_以文件可正常打开验证": "TsFile-977",
+  "TestWriteAddProperty/value_空字节串": "TsFile-978",
+  "TestWriteAddPropertyExtra/value_含内嵌_NUL_按字节写入": "TsFile-979",
+  "TestWriterAddPropertyBounds/value_超长_1_MiB": "TsFile-980",
+  "TestWriterAddPropertyBounds/关闭后调用": "TsFile-981",
+  "TestWriterFlush/写入后_Flush": "TsFile-982",
+  "TestWriterFlush/重复_Flush": "TsFile-983",
+  "TestWriterFlushCloseBounds/未写入即_Flush": "TsFile-984",
+  "TestWriterFlushCloseBounds/关闭后_Flush": "TsFile-985",
+  "TestWriterClose/正常_Close_数据完整可读": "TsFile-986",
+  "TestWriterCloseState/重复_Close": "TsFile-987",
+  "TestWriterCloseState/关闭后_WriteTableTablet": "TsFile-988",
+  "TestWriterCloseState/关闭后_AddProperty": "TsFile-989",
+  "TestWriterCloseBounds/关闭后_Flush": "TsFile-990",
+  "TestNewReader/path_正常文件": "TsFile-991",
+  "TestNewReader/path_不存在文件": "TsFile-992",
+  "TestNewReaderDir/path_目录": "TsFile-993",
+  "TestNewReader/path_空字符串": "TsFile-994",
+  "TestNewReader/path_含内嵌_NUL": "TsFile-995",
+  "TestQueryTable/合法表名": "TsFile-996",
+  "TestQueryTableCaseInsensitive/表名大小写不同": "TsFile-997",
+  "TestQueryTable/不存在的表": "TsFile-998",
+  "TestQueryTable/空字符串": "TsFile-999",
+  "TestQueryTable/含内嵌_NUL": "TsFile-1000",
+  "TestQueryColumns/单列合法": "TsFile-1001",
+  "TestQueryColumnsExtra/多列合法_顺序保持": "TsFile-1002",
+  "TestQueryColumns/不存在的列": "TsFile-1003",
+  "TestQueryColumns/空数组": "TsFile-1004",
+  "TestQueryColumns/数组含空字符串": "TsFile-1005",
+  "TestQueryColumns/数组含内嵌_NUL": "TsFile-1006",
+  "TestQueryColumnsExtra/数组含重复列_待实测钉死": "TsFile-1007",
+  "TestQueryColumnsCountBound/列数超_int32_上限": "TsFile-1008",
+  "TestQueryOptions/不传_option_全时段_无限行_行模式": "TsFile-1009",
+  "TestQueryOptions/options_含_nil": "TsFile-1010",
+  "TestQueryOptionsOrderIndependent/同一选项集不同顺序传入": "TsFile-1011",
+  "TestWithTimeRange/不传时间范围_默认全时段": "TsFile-1012",
+  "TestWithTimeRange/start_end_闭区间": "TsFile-1013",
+  "TestWithTimeRangeExtra/start_end": "TsFile-1014",
+  "TestWithTimeRange/start_end_倒置区间_空结果": "TsFile-1015",
+  "TestWithTimeRangeExtra/start_MinInt64_end_MaxInt64": "TsFile-1016",
+  "TestWithTimeRangeExtra/范围外_无命中": "TsFile-1017",
+  "TestWithTimeRangeExtra/与_WithOffset_组合": "TsFile-1018",
+  "TestWithTimeRange/时间范围_TagFilter_交集": "TsFile-1019",
+  "TestWithOffsetExtra/offset_0": "TsFile-1020",
+  "TestWithOffset/offset_1_跳过首行": "TsFile-1021",
+  "TestWithOffsetExtra/offset_行数": "TsFile-1022",
+  "TestWithOffset/offset_-1": "TsFile-1023",
+  "TestQueryOffsetLimitBounds/offset_MaxInt32": "TsFile-1024",
+  "TestWithOffsetExtra/offset_MaxInt32_1": "TsFile-1025",
+  "TestWithLimit/limit_1": "TsFile-1026",
+  "TestWithLimit/limit_0_空结果且无错误": "TsFile-1027",
+  "TestWithLimit/limit_-1_不限": "TsFile-1028",
+  "TestWithLimitExtra/limit_-2_按不限处理": "TsFile-1029",
+  "TestWithLimitExtra/limit_行数": "TsFile-1030",
+  "TestQueryOffsetLimitBounds/limit_MaxInt32": "TsFile-1031",
+  "TestWithLimitExtra/limit_MaxInt32_1": "TsFile-1032",
+  "TestOffsetAndLimit/Offset_与_Limit_同时使用": "TsFile-1033",
+  "TestOffsetLimitExtra/Offset_Limit_大于结果集": "TsFile-1034",
+  "TestWithBatchSize/batchSize_0_行模式可用": "TsFile-1035",
+  "TestWithBatchSizeExtra/batchSize_-1_按行模式": "TsFile-1036",
+  "TestWithBatchSizeExtra/batchSize_1": "TsFile-1037",
+  "TestWithBatchSizeExtra/batchSize_行数_不足一批": "TsFile-1038",
+  "TestWithBatchSizeExtra/batchSize_MaxInt32": "TsFile-1039",
+  "TestWithBatchSizeExtra/batchSize_MaxInt32_1": "TsFile-1040",
+  "TestWithBatchSize/批次循环到_io_EOF": "TsFile-1041",
+  "TestWithBatchSizeExtra/尾批次行数": "TsFile-1042",
+  "TestTagFilterConstruct/filter_nil": "TsFile-1043",
+  "TestTagFilterConstruct/列名为空串": "TsFile-1045",
+  "TestTagFilterConstruct/列名含_NUL": "TsFile-1046",
+  "TestTagFilterConstruct/值含_NUL": "TsFile-1047",
+  "TestTagFilterConstruct/Between_lower_upper": "TsFile-1048",
+  "TestTagFilterConstructExtra/Between_的_upper_含_NUL": "TsFile-1049",
+  "TestTagFilterConstructExtra/Not_nil": "TsFile-1050",
+  "TestTagFilterConstructExtra/And_合法_nil": "TsFile-1051",
+  "TestTagFilterOperators/Eq_命中": "TsFile-1052",
+  "TestTagFilterOperators/Neq": "TsFile-1053",
+  "TestTagFilterOperatorsExtra/Lt": "TsFile-1054",
+  "TestTagFilterOperatorsExtra/Lte": "TsFile-1055",
+  "TestTagFilterOperatorsExtra/Gt": "TsFile-1056",
+  "TestTagFilterOperatorsExtra/Gte": "TsFile-1057",
+  "TestTagFilterOperatorsExtra/Between": "TsFile-1058",
+  "TestTagFilterOperatorsExtra/不存在的值": "TsFile-1059",
+  "TestTagFilterInvalid/对_FIELD_列构造_Eq": "TsFile-1060",
+  "TestTagFilterInvalid/不存在的列": "TsFile-1061",
+  "TestTagFilterInvalidExtra/值类型与列不匹配": "TsFile-1062",
+  "TestTagFilterCombine/And": "TsFile-1063",
+  "TestTagFilterCombine/Or": "TsFile-1064",
+  "TestTagFilterCombine/Not": "TsFile-1065",
+  "TestTagFilterNestedExtra/And_Or_Not_深度_3_嵌套": "TsFile-1066",
+  "TestGetTableSchema/合法表名": "TsFile-1067",
+  "TestGetTableSchemaExtra/表名大小写不同": "TsFile-1068",
+  "TestGetTableSchema/不存在的表": "TsFile-1069",
+  "TestGetTableSchemaExtra/空字符串": "TsFile-1070",
+  "TestGetTableSchemaExtra/含内嵌_NUL": "TsFile-1071",
+  "TestGetAllTableSchemasExtra/单表文件": "TsFile-1072",
+  "TestGetAllTableSchemasExtra/只建表未写数据_Go_写接口最小文件": "TsFile-1074",
+  "TestGetAllTableSchemasExtra/Reader_Close_后已返回_Schema_仍可用": "TsFile-1075",
+  "TestResultSetNext/逐行读取顺序与行数": "TsFile-1076",
+  "TestResultSetNext/读到末尾返回_false_nil": "TsFile-1077",
+  "TestResultSetNextExtra/关闭后调用": "TsFile-1078",
+  "TestResultSetNext/批次模式结果集调用_Next": "TsFile-1079",
+  "TestResultSetMetadataExtra/列顺序与查询列一致": "TsFile-1080",
+  "TestResultSetMetadataExtra/时间戳列_第_1_列": "TsFile-1081",
+  "TestResultSetMetadataBoundsExtra/副本隔离": "TsFile-1082",
+  "TestResultSetMetadataBoundsExtra/关闭后调用": "TsFile-1083",
+  "TestResultSetIsNullExtra/列_1_时间戳": "TsFile-1084",
+  "TestResultSetIsNullExtra/列_n_末列": "TsFile-1085",
+  "TestResultSetIsNull/列_0": "TsFile-1086",
+  "TestResultSetIsNullExtra/列_-1": "TsFile-1087",
+  "TestResultSetIsNull/列_n_1_结果列为_time_value_n_2": "TsFile-1088",
+  "TestResultSetIsNull/未_Next_即调用": "TsFile-1089",
+  "TestResultSetIsNullExtra/批次模式结果集上调用_IsNull": "TsFile-1090",
+  "TestResultSetIsNullExtra/关闭后调用": "TsFile-1091",
+  "TestResultSetGetterTypes/Bool": "TsFile-1092",
+  "TestResultSetGetterTypes/Int32_含_DATE_列": "TsFile-1093",
+  "TestResultSetGetterTypes/Int64_含_TIMESTAMP_列": "TsFile-1094",
+  "TestResultSetGetterTypes/Float32": "TsFile-1095",
+  "TestResultSetGetterTypes/Float64": "TsFile-1096",
+  "TestResultSetGetterTypes/String_含空串": "TsFile-1097",
+  "TestResultSetGetterTypes/Bytes_含内嵌_NUL": "TsFile-1098",
+  "TestResultSetGetter/用错误_getter_读列_ErrTypeMismatch": "TsFile-1099",
+  "TestResultSetGetter/读空值_ErrNullValue": "TsFile-1100",
+  "TestResultSetGetter/列序号_0_-1_n_1_ErrOutOfRange": "TsFile-1101",
+  "TestResultSetGetter/未_Next_即取值_ErrNoCurrentRow": "TsFile-1102",
+  "TestNullSemantics/NULL_与_0_区分": "TsFile-1103",
+  "TestNullSemanticsExtra/NULL_与_false": "TsFile-1104",
+  "TestNullSemanticsExtra/NULL_与空串": "TsFile-1105",
+  "TestNullSemanticsExtra/NULL_与空字节串": "TsFile-1106",
+  "TestNullSemantics/Arrow_空值与标量判空一致": "TsFile-1107",
+  "TestConsumeMode/行模式与批次模式结果一致": "TsFile-1108",
+  "TestConsumeMode/行模式结果集调用_ReadArrowRecordBatch": "TsFile-1109",
+  "TestConsumeModeExtra/行模式结果集调用_ReadArrowBatch": "TsFile-1110",
+  "TestConsumeMode/批次模式结果集调用_getter": "TsFile-1111",
+  "TestConsumeModeExtra/批次模式结果集调用_IsNull": "TsFile-1112",
+  "TestConsumeModeExtra/ReadArrowRecordBatch_返回对象内容": "TsFile-1113",
+  "TestConsumeModeExtra/ReadArrowBatch_返回对象": "TsFile-1114",
+  "TestConsumeMode/批次模式_EOF_io_EOF": "TsFile-1115",
+  "TestConsumeModeExtra/跨批次分页_Offset_Limit_BatchSize": "TsFile-1116",
+  "TestConsumeModeExtra/结果集_Close_后读批次": "TsFile-1117",
+  "TestQueryCombos/TimeRange_TagFilter": "TsFile-1118",
+  "TestQueryCombosExtra/TimeRange_Offset": "TsFile-1119",
+  "TestQueryCombosExtra/TimeRange_Limit": "TsFile-1120",
+  "TestQueryCombosExtra/TagFilter_Offset": "TsFile-1121",
+  "TestQueryCombosExtra/TagFilter_Limit": "TsFile-1122",
+  "TestQueryCombosExtra/Offset_Limit": "TsFile-1123",
+  "TestQueryCombosExtra/TimeRange_TagFilter_Offset": "TsFile-1124",
+  "TestQueryCombosExtra/TimeRange_TagFilter_Limit": "TsFile-1125",
+  "TestQueryCombosExtra/TimeRange_Offset_Limit": "TsFile-1126",
+  "TestQueryCombosExtra/TagFilter_Offset_Limit": "TsFile-1127",
+  "TestQueryCombos/TimeRange_TagFilter_Offset_Limit": "TsFile-1128",
+  "TestQueryCombos/TimeRange_TagFilter_Offset_Limit_BatchSize": "TsFile-1129",
+  "TestQueryCombosExtra/全条件组合到空结果": "TsFile-1130",
+  "TestCloseSemanticsExtra/ResultSet_重复_Close": "TsFile-1131",
+  "TestCloseSemanticsExtra/Reader_重复_Close": "TsFile-1132",
+  "TestCloseSemanticsExtra/Tablet_重复_Close": "TsFile-1133",
+  "TestCloseSemanticsExtra/Writer_重复_Close": "TsFile-1134",
+  "TestCloseSemantics/Reader_Close_使所属结果集失效": "TsFile-1135",
+  "TestCloseSemanticsExtra/Reader_Close_后已交付_Arrow_对象仍可释放": "TsFile-1136",
+  "TestErrorModel/errors_Is_命中哨兵": "TsFile-1137",
+  "TestErrorModel/errors_As_取_Error_Code_Op": "TsFile-1138",
+  "TestErrorModel/ErrNoCurrentRow_命中": "TsFile-1139",
+  "TestErrorModel/ErrWrongResultMode_命中": "TsFile-1140",
+  "TestErrorModelExtra/ErrTableNotExist": "TsFile-1141",
+  "TestErrorModelExtra/ErrColumnNotExist": "TsFile-1142",
+  "TestErrorModelExtra/ErrInvalidSchema": "TsFile-1143",
+  "TestErrorModelExtra/ErrOverflow": "TsFile-1144",
+  "TestErrorModelExtra/ErrTypeMismatch": "TsFile-1145",
+  "TestErrorModelExtra/ErrInvalidPath": "TsFile-1146",
+  "TestErrorPathDisclosure/错误信息不含未脱敏路径": "TsFile-1147",
+  "TestRepeatedReadWriteLeak/反复读写_200_轮_无泄漏": "TsFile-1148",
+  "TestConcurrentReaders/多_goroutine_并发读_-race_无告警且结果正确": "TsFile-1149",
+  "TestResultSetConcurrentClose/单结果集_并发_Close": "TsFile-1150",
+  "TestColumnNameTagEmpty/TAG_列名为空串": "TsFile-1163",
+  "TestColumnNameNumeric/纯数字列名_读写往返": "TsFile-1164",
+  "TestColumnNameSpecialChars/含特殊字符与中文列名_读写往返": "TsFile-1165",
+  "TestColumnNameCaseNormalization/大小写混合列名_归一小写": "TsFile-1166",
+  "TestQueryColumnCaseSensitivity/查询列名大小写_大写传入": "TsFile-1167",
+  "TestNullMatrixTablet/TAG_列部分空值": "TsFile-1168",
+  "TestNullMatrixTablet/TAG_列全空值": "TsFile-1169",
+  "TestNullMatrixTablet/FIELD_列全空值": "TsFile-1170",
+  "TestNullMatrixTablet/全部列全空值": "TsFile-1171",
+  "TestNullMatrixArrow/Arrow_空值矩阵_TAG_部分空_FIELD_全空": "TsFile-1172",
+  "TestNullMatrixTenTypes/十类字段逐类型_NULL": "TsFile-1173",
+  "TestFloatLimitsRoundTrip/FLOAT32_有限极值": "TsFile-1174",
+  "TestFloatLimitsRoundTrip/FLOAT64_有限极值": "TsFile-1175",
+  "TestTextTypeRoundTrip/TEXT_类型读写往返": "TsFile-1176",
+  "TestWideColumns/255_个_FIELD_列": "TsFile-1177",
+  "TestWideColumns/255_个_TAG_列": "TsFile-1178",
+  "TestWideColumns/1000_列_记录型": "TsFile-1179",
+  "TestLargeDataWrite/万行级写入_文件规模记录": "TsFile-1180",
+  "TestLargeDataReadBack/万行级读回一致性": "TsFile-1181",
+  "TestLargeDataTagFilter/万行级_Tag_过滤": "TsFile-1182",
+  "TestAllTypesBoundaryScale/十类字段_边界值_大批量往返": "TsFile-1183",
+  "TestNullVsZeroScale/空值与零值区分_大批量": "TsFile-1184",
+  "TestValueFidelityString/字符串值_大小写与空格中文原样往返": "TsFile-1185",
+  "TestValueFidelityNumeric/数值_原样往返_含负零与极值": "TsFile-1186",
+  "TestValueFidelityBlob/BLOB_含_NUL_与_0xFF_原样往返": "TsFile-1187",
+  "TestValueFidelityNameVsValueCase/列名归一_但值保持原样": "TsFile-1188",
+  "TestValueFidelitySymbols/字符串值_符号全集原样往返": "TsFile-1189",
+  "TestValueFidelityAllBytes/BLOB_全字节_0x00_0xFF_原样往返": "TsFile-1190"
+ },
  "aliases": {}
 }

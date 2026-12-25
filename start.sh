@@ -7,7 +7,7 @@ set -u
 
 CMD="${1:-help}"
 TGT="${2:-}"
-REPORTS_DIR="${REPORT_DIR:-${TSFILE_REPORT_DIR:-reports}}"
+REPORTS_DIR="${PLM_REPORT_DIR:-${REPORT_DIR:-${TSFILE_REPORT_DIR:-reports}}}"
 BUILD_DIR="build"
 BIN="$BUILD_DIR/tsuite.test"
 GO_BIN="${GO_BIN:-/usr/local/go/bin/go}"
@@ -15,7 +15,6 @@ GO_BIN="${GO_BIN:-/usr/local/go/bin/go}"
 
 usage() { cat >&2 <<'EOF'
 Usage: sh start.sh <command> [target]
-  prepare              编译测试程序（go build + go test -c）
   all                  运行全部用例（go test -json → JUnit XML）
   page <name>          writer | tablet | reader | result
   case <case-id>       单条用例（例: RN145-005）
@@ -25,16 +24,7 @@ Usage: sh start.sh <command> [target]
 EOF
 }
 
-need_bin() { [ -x "$BIN" ] || { echo "ERROR: 未编译，先 sh start.sh prepare" >&2; exit 1; }; }
-
-prepare() {
-  echo "=== go build ==="
-  "$GO_BIN" build ./... || return 1
-  mkdir -p "$BUILD_DIR"
-  echo "=== go test -c ==="
-  "$GO_BIN" test -c -o "$BIN" ./tsuite || return 1
-  ls -lh "$BIN"
-}
+need_bin() { [ -x "$BIN" ] || { echo "ERROR: 测试程序未编译；请先通过 PLM 构建（产品源码构建）" >&2; exit 1; }; }
 
 # 运行过滤表达式并生成 JUnit XML；$1=filter $2=输出前缀 $3=可选 CASE_ID（写进 case_id 属性）
 run_filter() {
@@ -103,7 +93,7 @@ except Exception:
 rev = {}
 for cid, nodes in nmap.items():
     for n in (nodes if isinstance(nodes, list) else [nodes]):
-        rev[n] = cid
+        rev.setdefault(n, []).append(cid)
 try:
     cn = json.load(open('.plm-cn-names.json', encoding='utf-8')) or {}
 except Exception:
@@ -111,22 +101,24 @@ except Exception:
 out = []
 for c in cat:
     node = c['nodeId']
-    cid = rev.get(node)
-    item = {
-        'nodeId': node,
-        'automationType': c.get('automationType', 'ts-go'),
-        'sourceFile': c.get('sourceFile', 'tsuite/'),
-        'name': cn.get(cid, c.get('name', node.split('/', 1)[-1])),
-    }
-    if cid:
-        item['caseId'] = cid
-    out.append(item)
+    # 一个测试节点可承载多个 PLM 编号（如 872/873）：逐编号展开输出，
+    # 否则后写者覆盖前者，清单会少一条编号。
+    cids = rev.get(node) or [None]
+    for cid in cids:
+        item = {
+            'nodeId': node,
+            'automationType': c.get('automationType', 'ts-go'),
+            'sourceFile': c.get('sourceFile', 'tsuite/'),
+            'name': cn.get(cid, c.get('name', node.split('/', 1)[-1])),
+        }
+        if cid:
+            item['caseId'] = cid
+        out.append(item)
 print(json.dumps(out, ensure_ascii=False, indent=2))
 PY
 }
 
 case "$CMD" in
-  prepare) prepare;;
   all) all;;
   page) page "$TGT";;
   case) case_one "$TGT";;

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""go test -json → JUnit XML（用例名=子测试名=CASE_ID；case_id 属性可指定为 PLM CASE_ID）。"""
+"""go test -json → JUnit XML。case_id 属性：传入 PLM CASE_ID（单条 case 模式）时原样回填，
+未传入（all/page-*/cases 批量模式）时用子测试名（注意批量产物 PLM 侧不会自动认领）。"""
 import json, sys
 from xml.etree import ElementTree as ET
 
@@ -46,7 +47,11 @@ def main():
             continue
         parent, _, case = name.rpartition("/")
         case = case or name
-        cid = wanted if (wanted and case.upper() == wanted.upper()) else case
+        # case 单条模式：过滤器已由编号映射精确解析到目标子测试，PLM 编号必须原样回填。
+        # 旧条件（子测试名 == 编号才回填）只适用于「子测试名即 CASE_ID」的程序，
+        # 在映射模式下永不成立，会让 PLM 侧拿不到 case_id 而跳过全部结果。
+        # all/page-*/cases 批量模式不传 wanted，继续用子测试名。
+        cid = wanted or case
         tc = ET.SubElement(suite, "testcase", classname=parent, name=case, time=f"{entry['elapsed']:.3f}")
         if action == "fail":
             n_fail += 1

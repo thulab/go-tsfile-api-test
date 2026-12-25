@@ -74,8 +74,10 @@ ldd build/tsuite.test | grep tsfile    # 应指向 cpp/target/build/lib/libtsfil
 
 ## 自动化测试——go test（`start.sh`）
 
+> PLM 执行时依赖由「产品源码构建」准备：构建脚本生成 `.plm/go.work`（指向产品源码绑定落点）
+> 并编出 `build/tsuite.test`；`start.sh` 只负责跑测试，不再执行 `prepare`。
+
 ```bash
-sh start.sh prepare             # go build + go test -c → build/tsuite.test
 sh start.sh all                 # 全量用例 → reports/all.xml + all.jsonl
 sh start.sh page writer         # 按页面运行：writer | tablet | reader | result
 sh start.sh case <CASE_ID>      # 单条用例（需 PLM 映射已回填）→ reports/case-<CASE_ID>.xml
